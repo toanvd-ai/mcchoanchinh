@@ -1,6 +1,5 @@
 import "server-only";
 import { createServerClient } from "@supabase/ssr";
-import { createClient } from "@supabase/supabase-js";
 import { cookies } from "next/headers";
 import { SUPABASE_KEY, SUPABASE_URL } from "./config";
 
@@ -19,11 +18,4 @@ export async function getServerSupabase() {
       },
     },
   });
-}
-
-/** Client quyền quản trị — CHỈ dùng ở server cho việc không có phiên (vd. link lịch ICS). */
-export function getAdminSupabase() {
-  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
-  if (!SUPABASE_URL || !key) return null;
-  return createClient(SUPABASE_URL, key, { auth: { persistSession: false } });
 }

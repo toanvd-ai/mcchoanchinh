@@ -87,6 +87,6 @@ lines.push("select setval('merchants_id_seq', (select max(id) from merchants));"
 
 writeFileSync(join(root, "supabase/seed.sql"), lines.join("\n") + "\n");
 // Gộp schema + dữ liệu thành 1 file để dán một lần vào SQL Editor của Supabase
-const migration = readFileSync(join(root, "supabase/migrations/0001_init.sql"), "utf8");
+const migration = ["0001_init.sql", "0002_calendar_rpc.sql"].map((f) => readFileSync(join(root, "supabase/migrations", f), "utf8")).join("\n");
 writeFileSync(join(root, "supabase/setup.sql"), `-- DÁN TOÀN BỘ FILE NÀY VÀO SUPABASE → SQL EDITOR → RUN (chỉ chạy 1 lần trên project mới)\n\n${migration}\n${lines.join("\n")}\n`);
 console.log(`catalog: ${catalog.mcc.length} MCC, ${catalog.merchants.length} thương hiệu, ${catalog.cards.length} thẻ, ${RULES.length} luật`);
