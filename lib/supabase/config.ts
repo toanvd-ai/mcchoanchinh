@@ -3,8 +3,8 @@
  * nên được ghi thẳng vào code để deploy Vercel không cần nhập biến môi trường.
  * Biến môi trường (nếu có) sẽ được ưu tiên. KHÔNG bao giờ ghi secret / service_role key vào đây.
  */
-const PUBLIC_URL = "";
-const PUBLIC_KEY = "";
+const PUBLIC_URL = "https://unroecazezfqmhnhvgsm.supabase.co";
+const PUBLIC_KEY = "sb_publishable_TqzSqIZBXNR2d2C5wc-teg_zWMyD5Y8";
 
 export const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL || PUBLIC_URL;
 export const SUPABASE_KEY =
