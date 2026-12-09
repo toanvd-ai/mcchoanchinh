@@ -1,0 +1,108 @@
+brand,aliases,domain,mcc,alt_mcc,confidence,channel,sources,note,recorded_at
+WinMart / WinMart+,winmart|winmart+|vinmart,Mua sắm,5411,,Trung bình,Tại quầy,"S6, S11",Techcombank loại WinMart/WinMart+ khỏi CT hoàn tiền siêu thị (loại theo tên cửa hàng),2026-12-01
+Co.opmart / Co.opXtra,coopmart|co.op|coopxtra,Mua sắm,5411,,Trung bình,Tại quầy,S6,,2026-12-01
+Bách Hóa Xanh,bhx|bach hoa xanh,Mua sắm,5411,,Trung bình,Tại quầy,S6,,2026-12-01
+GO! (Big C cũ),go|big c|bigc,Mua sắm,5411,,Trung bình,Tại quầy,S6,Big C đã đổi tên thành GO!,2026-12-01
+AEON (siêu thị),aeon|aeon mall,Mua sắm,5411,,Trung bình,Tại quầy,S6,Gian hàng trong AEON Mall có MCC riêng,2026-12-01
+Circle K,circlek,Mua sắm,5411,5499,Trung bình,Tại quầy,S6,Cửa hàng tiện lợi thường là 5499 — cần xác minh,2026-12-01
+GS25,gs 25,Mua sắm,5499,5411,Trung bình,Tại quầy,S6,,2026-12-01
+Shopee,shopee food|shopeepay,Mua sắm,7278,5262,Thấp,Online,"S6, S8, S14",Cộng đồng ghi 7278 hoặc 5262; Shopee Singapore là 5331,2026-12-01
+Lazada,,Mua sắm,5411,4814,Thấp,Online,"S6, S8, S14",Lazada Singapore là 5311; dữ liệu VN chưa chắc,2026-12-01
+TikTok Shop,tiktok,Mua sắm,7311,5399,Thấp,Online,"S6, S14",7311 (quảng cáo) bị nhiều thẻ loại trừ,2026-12-01
+Thế Giới Di Động,tgdd|thegioididong|the gioi di dong,Mua sắm,5732,4812,Trung bình,Tại quầy,S6,,2026-12-01
+Điện Máy Xanh,dmx|dienmayxanh,Mua sắm,5732,4812,Trung bình,Tại quầy,S6,,2026-12-01
+FPT Shop,fptshop,Mua sắm,5732,5411,Thấp,Tại quầy,S6,Tùy chi nhánh,2026-12-01
+Long Châu,long chau|fpt long chau,Mua sắm,5912,,Trung bình,Tại quầy,S6,Nhà thuốc — nhiều thẻ tính vào Y tế,2026-12-01
+An Khang,nha thuoc an khang,Mua sắm,5912,,Trung bình,Tại quầy,S6,Nhà thuốc,2026-12-01
+Guardian,,Mua sắm,5912,,Trung bình,Tại quầy,S6,,2026-12-01
+Watsons,,Mua sắm,5977,,Trung bình,Tại quầy,S6,,2026-12-01
+Grab (GrabBike / GrabCar),grab|grabbike|grabcar,Di chuyển,4121,5499,Cao,App,"S6, S9",Một số giao dịch ra 5499,2026-12-01
+Nạp ví MoMo / ZaloPay / VNPay,momo|zalopay|vnpay|nap vi,Loại trừ,4829,6012,Trung bình,App,"S1, S6",Thường không được hoàn,2026-12-01
+Vietnam Airlines,vna|vietnamairlines,Du lịch,4511,,Trung bình,Online / phòng vé,S6,,2026-12-01
+Vietjet Air,vietjet,Du lịch,4511,,Trung bình,Online / phòng vé,S6,,2026-12-01
+Bamboo Airways,bamboo,Du lịch,4511,,Trung bình,Online,S6,,2026-12-01
+Agoda,,Du lịch,4722,,Trung bình,Online,S6,,2026-12-01
+Traveloka,,Du lịch,4722,,Trung bình,Online,S6,,2026-12-01
+Booking.com,booking,Du lịch,4722,4121,Thấp,Online,S6,,2026-12-01
+Airbnb,,Du lịch,4722,,Trung bình,Online,S6,,2026-12-01
+Vinpearl,,Du lịch,7996,7011,Trung bình,Tại quầy / online,S6,"Vui chơi thường 7996, lưu trú 7011",2026-12-01
+Khách sạn (đặt trên web khách sạn),khach san|hotel|resort,Du lịch,7011,,Trung bình,Online,S6,,2026-12-01
+Hilton,,Du lịch,3504,7011,Cao (mã chuẩn),Tại quầy,S1,Khách sạn ở VN có thể ra 7011 tùy POS,2026-12-01
+Marriott,,Du lịch,3509,7011,Cao (mã chuẩn),Tại quầy,S1,Khách sạn ở VN có thể ra 7011 tùy POS,2026-12-01
+Courtyard by Marriott,courtyard,Du lịch,3690,7011,Cao (mã chuẩn),Tại quầy,S1,Khách sạn ở VN có thể ra 7011 tùy POS,2026-12-01
+Sheraton,,Du lịch,3503,7011,Cao (mã chuẩn),Tại quầy,S1,Khách sạn ở VN có thể ra 7011 tùy POS,2026-12-01
+InterContinental,intercon,Du lịch,3512,7011,Cao (mã chuẩn),Tại quầy,S1,Khách sạn ở VN có thể ra 7011 tùy POS,2026-12-01
+Crowne Plaza,,Du lịch,3750,7011,Cao (mã chuẩn),Tại quầy,S1,Khách sạn ở VN có thể ra 7011 tùy POS,2026-12-01
+Sofitel,,Du lịch,3641,7011,Cao (mã chuẩn),Tại quầy,S1,Khách sạn ở VN có thể ra 7011 tùy POS,2026-12-01
+Novotel,,Du lịch,3642,7011,Cao (mã chuẩn),Tại quầy,S1,Khách sạn ở VN có thể ra 7011 tùy POS,2026-12-01
+Pullman,,Du lịch,3519,7011,Cao (mã chuẩn),Tại quầy,S1,Khách sạn ở VN có thể ra 7011 tùy POS,2026-12-01
+Hyatt,park hyatt|grand hyatt,Du lịch,3640,7011,Cao (mã chuẩn),Tại quầy,S1,Khách sạn ở VN có thể ra 7011 tùy POS,2026-12-01
+Shangri-La,shangrila,Du lịch,3545,7011,Cao (mã chuẩn),Tại quầy,S1,Khách sạn ở VN có thể ra 7011 tùy POS,2026-12-01
+Mövenpick,movenpick,Du lịch,3612,7011,Cao (mã chuẩn),Tại quầy,S1,Khách sạn ở VN có thể ra 7011 tùy POS,2026-12-01
+Singapore Airlines,sia,Du lịch,3075,4511,Cao (mã chuẩn),Online,S1,Đặt qua đại lý có thể ra 4722,2026-12-01
+Thai Airways,,Du lịch,3077,4511,Cao (mã chuẩn),Online,S1,Đặt qua đại lý có thể ra 4722,2026-12-01
+Korean Air,,Du lịch,3082,4511,Cao (mã chuẩn),Online,S1,Đặt qua đại lý có thể ra 4722,2026-12-01
+Asiana Airlines,asiana,Du lịch,3098,4511,Cao (mã chuẩn),Online,S1,Đặt qua đại lý có thể ra 4722,2026-12-01
+Cathay Pacific,cathay,Du lịch,3099,4511,Cao (mã chuẩn),Online,S1,Đặt qua đại lý có thể ra 4722,2026-12-01
+Malaysia Airlines,,Du lịch,3100,4511,Cao (mã chuẩn),Online,S1,Đặt qua đại lý có thể ra 4722,2026-12-01
+Japan Airlines,jal,Du lịch,3006,4511,Cao (mã chuẩn),Online,S1,Đặt qua đại lý có thể ra 4722,2026-12-01
+All Nippon Airways (ANA),ana,Du lịch,3161,4511,Cao (mã chuẩn),Online,S1,Đặt qua đại lý có thể ra 4722,2026-12-01
+EVA Air,eva,Du lịch,3084,4511,Cao (mã chuẩn),Online,S1,Đặt qua đại lý có thể ra 4722,2026-12-01
+China Airlines,,Du lịch,3078,4511,Cao (mã chuẩn),Online,S1,Đặt qua đại lý có thể ra 4722,2026-12-01
+Qatar Airways,qatar,Du lịch,3136,4511,Cao (mã chuẩn),Online,S1,Đặt qua đại lý có thể ra 4722,2026-12-01
+Emirates,,Du lịch,3026,4511,Cao (mã chuẩn),Online,S1,Đặt qua đại lý có thể ra 4722,2026-12-01
+Turkish Airlines,turkish,Du lịch,3047,4511,Cao (mã chuẩn),Online,S1,Đặt qua đại lý có thể ra 4722,2026-12-01
+Jetstar,,Du lịch,3079,4511,Cao (mã chuẩn),Online,S1,Đặt qua đại lý có thể ra 4722,2026-12-01
+Cebu Pacific,cebu,Du lịch,3072,4511,Cao (mã chuẩn),Online,S1,Đặt qua đại lý có thể ra 4722,2026-12-01
+Đóng phí bảo hiểm qua ví (MoMo / ZaloPay / VNPay),bao hiem qua vi,Bảo hiểm,4829,6012,Thấp,App,S6,"Đi qua ví thì ra MCC của ví, không phải 6300 — thường mất hoàn tiền",2026-12-01
+Be (xe công nghệ),be|bebike|becar,Di chuyển,4121,,Cao,App,S9,beFood tùy mã đăng ký (5812/5814),2026-12-02
+Xanh SM,xanhsm|xanh sm|gsm,Di chuyển,4121,,Cao,App,S9,,2026-12-02
+Mai Linh Taxi,mai linh,Di chuyển,4121,,Suy luận,Tại xe / app,,Theo mã ngành taxi; chưa có giao dịch thực tế,2026-12-02
+Vinasun Taxi,vinasun,Di chuyển,4121,,Suy luận,Tại xe / app,,Theo mã ngành taxi; chưa có giao dịch thực tế,2026-12-02
+Petrolimex,xang petrolimex,Di chuyển,5541,5542,Trung bình,Tại quầy,"S10, S11",Trả qua MoMo/QR có thể không được tính,2026-12-02
+PV Oil,pvoil,Di chuyển,5541,5542,Suy luận,Tại quầy,"S10, S11",Như Petrolimex; chưa có giao dịch thực tế,2026-12-02
+Trạm sạc VinFast (V-Green),vinfast|v-green|sac xe dien,Di chuyển,5552,,Suy luận,App / tại trạm,S11,Techcombank tính 5552 vào nhóm Xăng dầu,2026-12-02
+VETC / ePass (thu phí không dừng),vetc|epass|etc,Di chuyển,4784,4829,Thấp,App,"S3, S6",Nạp qua ví ra MCC của ví (thường bị loại trừ),2026-12-02
+Metro số 1 Bến Thành – Suối Tiên,metro|metro so 1,Di chuyển,4111,,Suy luận,Chạm thẻ tại cổng,S12,HSBC và Techcombank có ưu đãi riêng cho tuyến này,2026-12-02
+Tiki,,Mua sắm,5262,,Thấp,Online,S14,,2026-12-02
+Lotte Mart,lotte,Mua sắm,5411,,Trung bình,Tại quầy,S15,Chỉ khu bách hóa tự chọn; gian hàng thuê lại có MCC riêng,2026-12-02
+Emart,e-mart,Mua sắm,5411,,Suy luận,Tại quầy,,Theo mã ngành siêu thị,2026-12-02
+MM Mega Market,mega market|metro cash,Mua sắm,5300,5411,Suy luận,Tại quầy,,Mô hình bán sỉ; có thể ra 5300 hoặc 5411,2026-12-02
+Uniqlo,,Mua sắm,5651,5691,Suy luận,Tại quầy / online,,Theo mã ngành thời trang,2026-12-02
+Zara,,Mua sắm,5651,5621,Suy luận,Tại quầy,,Theo mã ngành thời trang,2026-12-02
+H&M,hm|h&m,Mua sắm,5651,5691,Suy luận,Tại quầy,,Theo mã ngành thời trang,2026-12-02
+Yody,,Mua sắm,5651,5691,Suy luận,Tại quầy / online,,Theo mã ngành thời trang,2026-12-02
+Canifa,,Mua sắm,5651,5641,Suy luận,Tại quầy / online,,Theo mã ngành thời trang,2026-12-02
+Nike / Adidas,nike|adidas,Mua sắm,5655,5661,Suy luận,Tại quầy,,Theo mã ngành đồ thể thao / giày,2026-12-02
+PNJ,,Mua sắm,5944,5094,Suy luận,Tại quầy,S13,Nhóm trang sức hay bị loại trừ,2026-12-02
+Hasaki,,Mua sắm,5977,,Suy luận,Tại quầy / online,,Theo mã ngành mỹ phẩm,2026-12-02
+CellphoneS,cellphones,Mua sắm,5732,4812,Suy luận,Tại quầy,,Theo mã ngành điện tử,2026-12-02
+Nguyễn Kim,nguyen kim,Mua sắm,5732,5722,Suy luận,Tại quầy,,Theo mã ngành điện máy,2026-12-02
+Vinschool,,Giáo dục,8211,,Trung bình,POS tại trường,S19,Techcombank nhận diện Vinschool theo mã đơn vị chấp nhận thẻ,2026-12-02
+RMIT Việt Nam,rmit,Giáo dục,8220,,Suy luận,Quầy thu ngân / online,,Đóng qua quầy Vietcombank là chuyển khoản — không tính chi tiêu thẻ,2026-12-02
+BUV (British University Vietnam),buv,Giáo dục,8220,,Suy luận,Quầy / online,,Theo mã ngành đại học,2026-12-02
+ILA,,Giáo dục,8299,,Suy luận,Tại trung tâm,,Trung tâm ngoại ngữ thường là 8299,2026-12-02
+VUS,,Giáo dục,8299,,Suy luận,Tại trung tâm,,Trung tâm ngoại ngữ thường là 8299,2026-12-02
+Apollo English,apollo,Giáo dục,8299,,Suy luận,Tại trung tâm,,Trung tâm ngoại ngữ thường là 8299,2026-12-02
+IDP / British Council (thi IELTS),ielts|idp|british council,Giáo dục,8299,,Suy luận,Online,,Phí thi có thể ghi nhận ở nước ngoài,2026-12-02
+Coursera / Udemy,coursera|udemy,Giáo dục,8299,5817,Thấp,Online (nước ngoài),S1,Có thể ra mã hàng số 5815–5818; giao dịch ngoại tệ,2026-12-02
+Prudential,pru,Bảo hiểm,6300,,Suy luận,Cổng PRU / MyVIB / POS,S20,VIB chỉ tính khi chủ thẻ trùng tên bên mua bảo hiểm,2026-12-02
+Manulife,,Bảo hiểm,6300,,Suy luận,Cổng hãng,,Đóng qua MoMo/ZaloPay ra MCC ví,2026-12-02
+AIA,,Bảo hiểm,6300,,Suy luận,Cổng hãng / AIA+,,Đóng qua ví ra MCC ví,2026-12-02
+Dai-ichi Life,daiichi,Bảo hiểm,6300,,Suy luận,Cổng hãng,,Đóng qua ví ra MCC ví,2026-12-02
+FWD,,Bảo hiểm,6300,5960,Suy luận,Online,,Bán online có thể ra 5960 (Techcombank loại trừ),2026-12-02
+Generali,,Bảo hiểm,6300,,Suy luận,Cổng hãng,,Đóng qua ví ra MCC ví,2026-12-02
+Bảo Việt,bao viet|baoviet,Bảo hiểm,6300,,Suy luận,Quầy / online,,Đóng qua ví ra MCC ví,2026-12-02
+PVI,,Bảo hiểm,6300,5960,Suy luận,Quầy / online,,"Bảo hiểm xe, du lịch mua online có thể ra 5960",2026-12-02
+Vietravel,,Du lịch,4722,,Suy luận,Văn phòng / online,S27,,2026-12-02
+Saigontourist,,Du lịch,4722,,Suy luận,Văn phòng / online,,,2026-12-02
+VNA Holidays,,Du lịch,4722,4511,Suy luận,Online,,Combo vé + khách sạn của Vietnam Airlines,2026-12-02
+Trip.com,trip,Du lịch,4722,,Suy luận,Online,S29,Có thể ghi nhận là giao dịch nước ngoài,2026-12-02
+Klook,,Du lịch,4722,,Suy luận,Online,,Có thể ghi nhận là giao dịch nước ngoài,2026-12-02
+Expedia,,Du lịch,4722,,Suy luận,Online,,Có thể ghi nhận là giao dịch nước ngoài,2026-12-02
+Vexere,,Du lịch,4722,4131,Suy luận,Online,S28,Đại lý vé xe/tàu,2026-12-02
+Đường sắt Việt Nam (dsvn.vn),dsvn|duong sat|tau hoa,Du lịch,4112,,Suy luận,Online / nhà ga,S1,Techcombank Signature tính 4112 vào Du lịch,2026-12-02
+FUTA / Phương Trang,futa|phuong trang,Di chuyển,4131,,Suy luận,App / quầy,S1,Mã xe khách,2026-12-02
+Sun World,,Du lịch,7996,7991,Suy luận,Tại cổng / online,S25,Techcombank Spark tính 7996 vào Giải trí,2026-12-02
+VinWonders,,Du lịch,7996,,Suy luận,Tại cổng / online,"S6, S25",,2026-12-02
+Mường Thanh,muong thanh,Du lịch,7011,,Suy luận,Tại quầy / online,,"Chuỗi nội địa, không có mã chuỗi riêng",2026-12-02

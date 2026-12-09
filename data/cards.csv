@@ -1,0 +1,33 @@
+id,bank,name,network,benefit,annual_fee,fee_waiver,fx_fee,status,url,sources
+tcb-spark,Techcombank,Techcombank Spark,Mastercard Platinum,Hoàn điểm U-Point theo nhóm tự chọn,699.000,"Hoàn năm đầu nếu chi ≥1,5 triệu trong 30 ngày; từ năm 2 hoàn nếu năm trước chi ≥120 triệu","2,59%",Đang phát hành,https://techcombank.com/khach-hang-ca-nhan/chi-tieu/the/the-tin-dung/techcombank-spark,S30
+tcb-everyday,Techcombank,Techcombank Everyday,Visa,Hoàn điểm mua sắm online,599.000,"Hoàn năm đầu nếu chi ≥1,5 triệu trong 30 ngày","2,95%",Đang phát hành,https://techcombank.com/khach-hang-ca-nhan/chi-tieu/the/the-tin-dung,"S31, S33"
+tcb-style,Techcombank,Techcombank Style,Visa,Hoàn điểm TMĐT,899.000,Thẻ hiện hữu,"2,59%",Ngưng phát hành,https://techcombank.com/khach-hang-ca-nhan/chi-tieu/the/the-tin-dung,"S31, S33"
+tcb-visa-eco,Techcombank,Techcombank Visa Eco,Visa,"Hoàn điểm bảo hiểm, giáo dục",599.000,Miễn phí theo thể lệ,,Đang phát hành,https://techcombank.com/thong-tin/blog/the-tin-dung-techcombank-visa-eco,"S31, S33"
+tcb-visa-signature,Techcombank,Techcombank Visa Signature,Visa Signature,Hoàn tiền theo lĩnh vực,1.499.000,"Miễn cho Priority/Private; KH khác hoàn năm đầu nếu chi ≥5 triệu trong 30 ngày","1,1%",Đang phát hành,https://techcombank.com/khach-hang-ca-nhan/chi-tieu/the/the-tin-dung/techcombank-visa-signature,S32
+tcb-priority-signature,Techcombank,Techcombank Priority Visa Signature,Visa Signature,Hoàn tiền theo lĩnh vực,Miễn phí (hội viên Priority),Chỉ cho hội viên Priority,"1,1%",Đang phát hành,https://techcombank.com/khach-hang-ca-nhan/chi-tieu/the/the-tin-dung/techcombank-priority-visa-signature,S31
+tcb-vna-platinum,Techcombank,Vietnam Airlines Techcombank Visa Platinum,Visa Platinum,Tích dặm Bông Sen Vàng (không hoàn tiền),990.000,Hoàn năm đầu nếu chi ≥3 triệu trong 30 ngày,"2,59%",Đang phát hành,https://techcombank.com/khach-hang-ca-nhan/chi-tieu/the/the-tin-dung,"S33, S34"
+vib-one-gold,VIB,VIB One Card – Gold,Hạng Gold,Hoàn tiền theo danh mục tự chọn (1/5),999.000,Miễn cho KH Premier; hoàn phí năm đầu theo CT mở thẻ,Theo biểu phí,Đang phát hành,https://www.vib.com.vn/vn/the-tin-dung/vib-one-card,"S35, S36"
+vib-one-platinum,VIB,VIB One Card – Platinum,Hạng Platinum,Hoàn tiền theo danh mục tự chọn (2/5),1.999.000,Miễn cho KH Priority,3%,Đang phát hành,https://www.vib.com.vn/vn/the-tin-dung/vib-one-card,"S35, S36, S41"
+vib-one-signature,VIB,VIB One Card – Signature,Hạng Signature,Hoàn tiền theo danh mục tự chọn (3/5),2.999.000,Hoàn phí theo số dư & chi tiêu năm (tối đa 3 triệu),"0% trong 3 kỳ đầu, sau đó 1%",Đang phát hành,https://www.vib.com.vn/vn/the-tin-dung/vib-one-card,"S35, S36"
+vib-max-card,VIB,VIB Max Card,Gói hội viên,Hoàn tiền theo gói hội viên + danh mục,Miễn phí thường niên (thu phí hội viên),"Hoàn phí hội viên nếu chi bình quân 3 kỳ: Plus >30 triệu, Pro >50 triệu",,Đang phát hành,https://www.vib.com.vn/vn/max-card,"S37, S40"
+vib-cash-back,VIB,VIB Cash Back,Mastercard,Hoàn tiền theo danh mục đăng ký,899.000,Miễn năm đầu khi đạt điều kiện chi tiêu,,Đang phát hành,https://www.vib.com.vn/vn/the-tin-dung,"S38, S40"
+vib-family-link,VIB,VIB Family Link,Visa,Hoàn điểm Giáo dục / Y tế / Bảo hiểm (chọn 1),899.000,Giảm 50% phí trọn đời cho 2 thẻ chính mở cùng lúc,,Đang phát hành,https://www.vib.com.vn/vn/the-tin-dung/vib-family-link,"S39, S40"
+vib-ivy,VIB,VIB Ivy Card,,Tích điểm 1% mọi giao dịch,Miễn phí trọn đời,,,Đang phát hành,https://www.vib.com.vn/vn/the-tin-dung,S40
+vib-rewards-unlimited,VIB,VIB Rewards Unlimited,,Tích điểm không giới hạn,,,,Đang phát hành,https://www.vib.com.vn/vn/the-tin-dung,S40
+vib-travel-elite,VIB,VIB Travel Élite,,Tích điểm / dặm du lịch,,,0%,Đang phát hành,https://www.vib.com.vn/vn/the-tin-dung,S40
+vib-premier-boundless,VIB,VIB Premier Boundless,,Tích điểm (x2 khi chi ≥10 triệu/kỳ),,,,Đang phát hành,https://www.vib.com.vn/vn/the-tin-dung/vib-premier-boundless/chuong-trinh-dam-thuong,S40
+vib-priority-signature,VIB,VIB Priority Signature,Visa Signature,"Hoàn tiền đến 10,8 triệu/năm",,Dành cho KH ưu tiên,"1,1%",Đang phát hành,https://www.vib.com.vn/vn/khach-hang-uu-tien,S41
+cake-standard,Cake by VPBank,Cake 2in1 – Standard (Freedom),Visa,Hoàn tiền 20% nhiều ngành hàng,399.000 + VAT (cần xác minh),Hoàn phí khi chi tiêu đủ điều kiện,,Đang phát hành,https://cake.vn/the/the-cake-2in1,"S43, S44, S45, S47"
+cake-premium,Cake by VPBank,Cake 2in1 – Premium,Visa,Tự chọn nhóm ngành hoàn tiền,Cần xác minh,,,Đang phát hành (từ 08/2026),https://cake.vn/the/the-cake-2in1,"S46, S47"
+cake-be,Cake by VPBank,Be Cake 2in1,Đồng thương hiệu Be,Hoàn 20% chi tiêu tại app Be,Cần xác minh,,,Đang phát hành,https://cake.vn/the-tin-dung,S43
+cake-vieon,Cake by VPBank,VieON Cake 2in1,Đồng thương hiệu VieON,Hoàn 20% chi tiêu tại app VieON,Cần xác minh,,,Đang phát hành,https://cake.vn/the-tin-dung,"S43, S44"
+cake-tudo,Cake by VPBank,Thẻ Tự Do 2in1,Đồng thương hiệu Vietnam Post,Hoàn 20% chi tiêu tại app đối tác,Cần xác minh,,,Đang phát hành,https://cake.vn/the-tin-dung,"S43, S48"
+tpb-evo,TPBank,TPBank EVO,Visa,Hoàn tiền chi tiêu online,Cần xác minh,Miễn phí năm đầu nếu có 3 giao dịch trong 90 ngày,,Đang phát hành,https://tpb.vn/the-tin-dung-evo,"S52, S53, S54"
+tpb-jcb-cashback,TPBank,TPBank JCB Cashback,JCB Platinum,Hoàn tiền ẩm thực,Cần xác minh,"Hoàn phí năm đầu khi chi ≥1,5 triệu trong 45 ngày",,Đang phát hành,,"S56, S57"
+tpb-world-mc,TPBank,TPBank World Mastercard,Mastercard World,"Hoàn tiền y tế, giáo dục",Cần xác minh,,,Đang phát hành,,S58
+tpb-visa-signature,TPBank,TPBank Visa Signature,Visa Signature,"Hoàn tiền khách sạn, nghỉ dưỡng",Cần xác minh,,"0,95%",Đang phát hành,,S59
+tpb-visa-platinum,TPBank,TPBank Visa Platinum,Visa Platinum,Ưu đãi theo chương trình,Cần xác minh,,,Đang phát hành,,S59
+hsbc-live-plus,HSBC,HSBC Live+,Visa Platinum,"Hoàn tiền ẩm thực, mua sắm",800.000 (cần xác minh),Miễn phí năm đầu theo CT mở thẻ,Cần xác minh,Đang phát hành,https://www.hsbc.com.vn/the-tin-dung/,"S62, S63, S70"
+hsbc-cashback,HSBC,HSBC Visa Signature Cash Back,Visa Signature,Hoàn tiền siêu thị & tạp hóa,800.000,Miễn phí năm đầu theo CT mở thẻ,"3,25–3,5%",Đang phát hành,https://hsbc.com.vn/en-vn/credit-cards/products/cashback/,"S64, S65, S66, S70"
+hsbc-travelone,HSBC,HSBC TravelOne,Mastercard,Tích điểm đổi dặm bay / điểm khách sạn,1.500.000,,"1,99%",Đang phát hành,https://www.hsbc.com.vn/en-vn/credit-cards/products/travelone/,"S65, S66, S67"
+hsbc-premier-world,HSBC,HSBC Premier World Mastercard,Mastercard World,Tích điểm thưởng,Miễn phí (KH Premier),Chỉ cho KH Premier,,Đang phát hành,,S68

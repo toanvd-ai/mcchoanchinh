@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --surface: #ffffff;
+  --soft: #f4f6f5;
+  --ink: #14201d;
+  --muted: #5b6b66;
+  --line: #e2e8e5;
+  --accent: #0f766e;
+  --accent-soft: #e6f4f1;
+  --warn: #b45309;
+  --warn-soft: #fef6e7;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface: #0e1513;
+    --soft: #17211e;
+    --ink: #e7efec;
+    --muted: #93a39e;
+    --line: #26322e;
+    --accent: #2dd4bf;
+    --accent-soft: #10302b;
+    --warn: #fbbf24;
+    --warn-soft: #2d2410;
+  }
+}
+
+@theme inline {
+  --color-surface: var(--surface);
+  --color-soft: var(--soft);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --font-sans: "Be Vietnam Pro", system-ui, sans-serif;
+}
+
+body {
+  background: var(--surface);
+  color: var(--ink);
+  font-family: "Be Vietnam Pro", system-ui, sans-serif;
+}
+
+input, select, button { font: inherit; }
+.tabular { font-variant-numeric: tabular-nums; }

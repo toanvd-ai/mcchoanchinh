@@ -1,0 +1,2504 @@
+{
+ "generatedAt": "2026-12-09T05:18:37.381Z",
+ "mcc": [
+  {
+   "mcc": "5411",
+   "domain": "Mua sắm",
+   "group": "Siêu thị & tạp hóa",
+   "nameVi": "Siêu thị, cửa hàng tạp hóa",
+   "nameEn": "Grocery Stores, Supermarkets"
+  },
+  {
+   "mcc": "5499",
+   "domain": "Mua sắm",
+   "group": "Siêu thị & tạp hóa",
+   "nameVi": "Cửa hàng tiện lợi, thực phẩm chuyên biệt",
+   "nameEn": "Misc Food Stores – Convenience Stores & Specialty Markets",
+   "note": "Cửa hàng tiện lợi (GS25…) hay ra mã này"
+  },
+  {
+   "mcc": "5300",
+   "domain": "Mua sắm",
+   "group": "Siêu thị & tạp hóa",
+   "nameVi": "Đại siêu thị bán sỉ",
+   "nameEn": "Wholesale Clubs"
+  },
+  {
+   "mcc": "5462",
+   "domain": "Mua sắm",
+   "group": "Siêu thị & tạp hóa",
+   "nameVi": "Tiệm bánh",
+   "nameEn": "Bakeries",
+   "note": "Techcombank tính vào nhóm Siêu thị"
+  },
+  {
+   "mcc": "5311",
+   "domain": "Mua sắm",
+   "group": "Bách hóa tổng hợp",
+   "nameVi": "Trung tâm thương mại, bách hóa",
+   "nameEn": "Department Stores"
+  },
+  {
+   "mcc": "5310",
+   "domain": "Mua sắm",
+   "group": "Bách hóa tổng hợp",
+   "nameVi": "Cửa hàng giảm giá",
+   "nameEn": "Discount Stores"
+  },
+  {
+   "mcc": "5331",
+   "domain": "Mua sắm",
+   "group": "Bách hóa tổng hợp",
+   "nameVi": "Cửa hàng tạp hóa tổng hợp",
+   "nameEn": "Variety Stores",
+   "note": "Shopee Singapore dùng mã này (tham khảo)"
+  },
+  {
+   "mcc": "5399",
+   "domain": "Mua sắm",
+   "group": "Bách hóa tổng hợp",
+   "nameVi": "Hàng hóa tổng hợp khác",
+   "nameEn": "Misc General Merchandise",
+   "note": "TikTok Shop có lúc ra mã này (cộng đồng)"
+  },
+  {
+   "mcc": "5611",
+   "domain": "Mua sắm",
+   "group": "Thời trang",
+   "nameVi": "Quần áo, phụ kiện nam",
+   "nameEn": "Men's & Boys' Clothing & Accessories"
+  },
+  {
+   "mcc": "5621",
+   "domain": "Mua sắm",
+   "group": "Thời trang",
+   "nameVi": "Thời trang nữ may sẵn",
+   "nameEn": "Women's Ready-to-Wear Stores"
+  },
+  {
+   "mcc": "5631",
+   "domain": "Mua sắm",
+   "group": "Thời trang",
+   "nameVi": "Phụ kiện nữ",
+   "nameEn": "Women's Accessory & Specialty Shops"
+  },
+  {
+   "mcc": "5641",
+   "domain": "Mua sắm",
+   "group": "Thời trang",
+   "nameVi": "Quần áo trẻ em",
+   "nameEn": "Children's & Infants' Wear"
+  },
+  {
+   "mcc": "5651",
+   "domain": "Mua sắm",
+   "group": "Thời trang",
+   "nameVi": "Thời trang gia đình",
+   "nameEn": "Family Clothing Stores"
+  },
+  {
+   "mcc": "5655",
+   "domain": "Mua sắm",
+   "group": "Thời trang",
+   "nameVi": "Quần áo thể thao",
+   "nameEn": "Sports & Riding Apparel"
+  },
+  {
+   "mcc": "5661",
+   "domain": "Mua sắm",
+   "group": "Thời trang",
+   "nameVi": "Giày dép",
+   "nameEn": "Shoe Stores"
+  },
+  {
+   "mcc": "5691",
+   "domain": "Mua sắm",
+   "group": "Thời trang",
+   "nameVi": "Quần áo nam nữ",
+   "nameEn": "Men's & Women's Clothing Stores"
+  },
+  {
+   "mcc": "5699",
+   "domain": "Mua sắm",
+   "group": "Thời trang",
+   "nameVi": "May mặc, phụ kiện khác",
+   "nameEn": "Misc Apparel & Accessory Shops"
+  },
+  {
+   "mcc": "5977",
+   "domain": "Mua sắm",
+   "group": "Mỹ phẩm & nhà thuốc",
+   "nameVi": "Mỹ phẩm",
+   "nameEn": "Cosmetic Stores"
+  },
+  {
+   "mcc": "5912",
+   "domain": "Mua sắm",
+   "group": "Mỹ phẩm & nhà thuốc",
+   "nameVi": "Nhà thuốc",
+   "nameEn": "Drug Stores & Pharmacies",
+   "note": "Nhiều thẻ xếp vào nhóm Y tế, không phải Mua sắm"
+  },
+  {
+   "mcc": "5732",
+   "domain": "Mua sắm",
+   "group": "Điện tử & gia dụng",
+   "nameVi": "Cửa hàng điện tử",
+   "nameEn": "Electronics Stores"
+  },
+  {
+   "mcc": "5722",
+   "domain": "Mua sắm",
+   "group": "Điện tử & gia dụng",
+   "nameVi": "Đồ gia dụng",
+   "nameEn": "Household Appliance Stores"
+  },
+  {
+   "mcc": "5045",
+   "domain": "Mua sắm",
+   "group": "Điện tử & gia dụng",
+   "nameVi": "Máy tính, thiết bị ngoại vi",
+   "nameEn": "Computers, Peripherals & Software"
+  },
+  {
+   "mcc": "5734",
+   "domain": "Mua sắm",
+   "group": "Điện tử & gia dụng",
+   "nameVi": "Phần mềm máy tính",
+   "nameEn": "Computer Software Stores",
+   "note": "Techcombank Visa Signature loại trừ"
+  },
+  {
+   "mcc": "5712",
+   "domain": "Mua sắm",
+   "group": "Nhà cửa",
+   "nameVi": "Nội thất",
+   "nameEn": "Furniture, Home Furnishings & Equipment"
+  },
+  {
+   "mcc": "5719",
+   "domain": "Mua sắm",
+   "group": "Nhà cửa",
+   "nameVi": "Đồ trang trí nhà",
+   "nameEn": "Misc Home Furnishing Specialty Stores"
+  },
+  {
+   "mcc": "5200",
+   "domain": "Mua sắm",
+   "group": "Nhà cửa",
+   "nameVi": "Kho vật liệu gia đình",
+   "nameEn": "Home Supply Warehouse Stores"
+  },
+  {
+   "mcc": "5251",
+   "domain": "Mua sắm",
+   "group": "Nhà cửa",
+   "nameVi": "Đồ kim khí",
+   "nameEn": "Hardware Stores"
+  },
+  {
+   "mcc": "5944",
+   "domain": "Mua sắm",
+   "group": "Trang sức",
+   "nameVi": "Trang sức, đồng hồ",
+   "nameEn": "Jewelry, Watch, Clock & Silverware Stores",
+   "note": "VIB, Techcombank Spark tính Mua sắm/Thời trang; ACB, VietinBank loại trừ"
+  },
+  {
+   "mcc": "5094",
+   "domain": "Mua sắm",
+   "group": "Trang sức",
+   "nameVi": "Đá quý, kim loại quý, đồng hồ",
+   "nameEn": "Precious Stones & Metals, Watches & Jewelry",
+   "note": "ACB loại trừ (nhóm trang sức)"
+  },
+  {
+   "mcc": "7631",
+   "domain": "Mua sắm",
+   "group": "Trang sức",
+   "nameVi": "Sửa đồng hồ, trang sức",
+   "nameEn": "Watch, Clock & Jewelry Repair",
+   "note": "ACB loại trừ (nhóm trang sức)"
+  },
+  {
+   "mcc": "5942",
+   "domain": "Mua sắm",
+   "group": "Sách, thể thao & quà",
+   "nameVi": "Nhà sách",
+   "nameEn": "Book Stores",
+   "note": "VietinBank tính vào Giáo dục"
+  },
+  {
+   "mcc": "5943",
+   "domain": "Mua sắm",
+   "group": "Sách, thể thao & quà",
+   "nameVi": "Văn phòng phẩm",
+   "nameEn": "Stationery, Office & School Supply Stores",
+   "note": "VietinBank tính vào Giáo dục"
+  },
+  {
+   "mcc": "5941",
+   "domain": "Mua sắm",
+   "group": "Sách, thể thao & quà",
+   "nameVi": "Dụng cụ thể thao",
+   "nameEn": "Sporting Goods Stores"
+  },
+  {
+   "mcc": "5945",
+   "domain": "Mua sắm",
+   "group": "Sách, thể thao & quà",
+   "nameVi": "Đồ chơi, sở thích",
+   "nameEn": "Hobby, Toy & Game Shops",
+   "note": "Techcombank loại trừ; VIB tính vào Mua sắm"
+  },
+  {
+   "mcc": "5947",
+   "domain": "Mua sắm",
+   "group": "Sách, thể thao & quà",
+   "nameVi": "Quà tặng, lưu niệm",
+   "nameEn": "Gift, Card, Novelty & Souvenir Shops"
+  },
+  {
+   "mcc": "5262",
+   "domain": "Mua sắm",
+   "group": "Mua sắm online",
+   "nameVi": "Sàn thương mại điện tử",
+   "nameEn": "Marketplaces",
+   "note": "Mã mới; Home Credit tính là TMĐT"
+  },
+  {
+   "mcc": "5964",
+   "domain": "Mua sắm",
+   "group": "Mua sắm online",
+   "nameVi": "Bán hàng qua catalog",
+   "nameEn": "Direct Marketing – Catalog Merchant"
+  },
+  {
+   "mcc": "5969",
+   "domain": "Mua sắm",
+   "group": "Mua sắm online",
+   "nameVi": "Tiếp thị trực tiếp khác",
+   "nameEn": "Direct Marketing – Other Direct Marketers",
+   "note": "Techcombank Visa Signature loại trừ"
+  },
+  {
+   "mcc": "5999",
+   "domain": "Mua sắm",
+   "group": "Mua sắm online",
+   "nameVi": "Bán lẻ chuyên biệt khác",
+   "nameEn": "Misc & Specialty Retail Stores",
+   "note": "Techcombank loại trừ; VIB tính vào Mua sắm"
+  },
+  {
+   "mcc": "5309",
+   "domain": "Mua sắm",
+   "group": "Miễn thuế",
+   "nameVi": "Cửa hàng miễn thuế",
+   "nameEn": "Duty Free Stores",
+   "note": "Có thẻ tính vào Du lịch"
+  },
+  {
+   "mcc": "4121",
+   "domain": "Di chuyển",
+   "group": "Xe công nghệ & taxi",
+   "nameVi": "Taxi, xe công nghệ",
+   "nameEn": "Taxicabs & Limousines",
+   "note": "Grab thường ra mã này; Techcombank Signature xếp vào Du lịch"
+  },
+  {
+   "mcc": "4111",
+   "domain": "Di chuyển",
+   "group": "Giao thông công cộng",
+   "nameVi": "Vận tải hành khách nội đô (metro, buýt, phà)",
+   "nameEn": "Local & Suburban Commuter Passenger Transportation incl. Ferries"
+  },
+  {
+   "mcc": "4131",
+   "domain": "Di chuyển",
+   "group": "Giao thông công cộng",
+   "nameVi": "Xe khách, xe buýt",
+   "nameEn": "Bus Lines"
+  },
+  {
+   "mcc": "4112",
+   "domain": "Di chuyển",
+   "group": "Giao thông công cộng",
+   "nameVi": "Đường sắt chở khách",
+   "nameEn": "Passenger Railways"
+  },
+  {
+   "mcc": "4789",
+   "domain": "Di chuyển",
+   "group": "Giao thông công cộng",
+   "nameVi": "Dịch vụ vận chuyển khác",
+   "nameEn": "Transportation Services – Not Elsewhere Classified"
+  },
+  {
+   "mcc": "4784",
+   "domain": "Di chuyển",
+   "group": "Phí đường",
+   "nameVi": "Phí cầu đường (ETC)",
+   "nameEn": "Tolls & Bridge Fees",
+   "note": "Sacombank xếp vào nhóm MCC đặc biệt"
+  },
+  {
+   "mcc": "5541",
+   "domain": "Di chuyển",
+   "group": "Xăng dầu",
+   "nameVi": "Cây xăng",
+   "nameEn": "Service Stations"
+  },
+  {
+   "mcc": "5542",
+   "domain": "Di chuyển",
+   "group": "Xăng dầu",
+   "nameVi": "Trụ bơm xăng tự động",
+   "nameEn": "Automated Fuel Dispensers"
+  },
+  {
+   "mcc": "5172",
+   "domain": "Di chuyển",
+   "group": "Xăng dầu",
+   "nameVi": "Xăng dầu (bán buôn)",
+   "nameEn": "Petroleum & Petroleum Products",
+   "note": "Techcombank tính vào nhóm Xăng dầu"
+  },
+  {
+   "mcc": "5983",
+   "domain": "Di chuyển",
+   "group": "Xăng dầu",
+   "nameVi": "Đại lý nhiên liệu (gas, dầu)",
+   "nameEn": "Fuel Dealers – Fuel Oil, Wood, Coal & LPG",
+   "note": "Techcombank tính vào nhóm Xăng dầu"
+  },
+  {
+   "mcc": "5552",
+   "domain": "Di chuyển",
+   "group": "Sạc xe điện",
+   "nameVi": "Trạm sạc xe điện",
+   "nameEn": "Electric Vehicle Charging",
+   "note": "Mã mới; Techcombank tính vào nhóm Xăng dầu"
+  },
+  {
+   "mcc": "7523",
+   "domain": "Di chuyển",
+   "group": "Gửi xe",
+   "nameVi": "Bãi gửi xe",
+   "nameEn": "Parking Lots, Parking Meters & Garages"
+  },
+  {
+   "mcc": "7512",
+   "domain": "Di chuyển",
+   "group": "Thuê xe",
+   "nameVi": "Thuê ô tô",
+   "nameEn": "Automobile Rental Agency",
+   "note": "Techcombank Signature xếp vào Du lịch"
+  },
+  {
+   "mcc": "7513",
+   "domain": "Di chuyển",
+   "group": "Thuê xe",
+   "nameVi": "Thuê xe tải",
+   "nameEn": "Truck & Utility Trailer Rentals"
+  },
+  {
+   "mcc": "7538",
+   "domain": "Di chuyển",
+   "group": "Bảo dưỡng xe",
+   "nameVi": "Sửa chữa, bảo dưỡng xe",
+   "nameEn": "Automotive Service Shops (Non-Dealer)"
+  },
+  {
+   "mcc": "7542",
+   "domain": "Di chuyển",
+   "group": "Bảo dưỡng xe",
+   "nameVi": "Rửa xe",
+   "nameEn": "Car Washes"
+  },
+  {
+   "mcc": "5533",
+   "domain": "Di chuyển",
+   "group": "Bảo dưỡng xe",
+   "nameVi": "Phụ tùng ô tô",
+   "nameEn": "Automotive Parts & Accessories Stores"
+  },
+  {
+   "mcc": "5532",
+   "domain": "Di chuyển",
+   "group": "Bảo dưỡng xe",
+   "nameVi": "Lốp xe",
+   "nameEn": "Automotive Tire Stores"
+  },
+  {
+   "mcc": "5511",
+   "domain": "Di chuyển",
+   "group": "Mua xe",
+   "nameVi": "Đại lý ô tô",
+   "nameEn": "Car & Truck Dealers (New & Used)"
+  },
+  {
+   "mcc": "5571",
+   "domain": "Di chuyển",
+   "group": "Mua xe",
+   "nameVi": "Cửa hàng xe máy",
+   "nameEn": "Motorcycle Shops & Dealers"
+  },
+  {
+   "mcc": "8211",
+   "domain": "Giáo dục",
+   "group": "Phổ thông",
+   "nameVi": "Trường tiểu học, THCS, THPT",
+   "nameEn": "Elementary & Secondary Schools"
+  },
+  {
+   "mcc": "8220",
+   "domain": "Giáo dục",
+   "group": "Đại học",
+   "nameVi": "Đại học, cao đẳng",
+   "nameEn": "Colleges, Universities, Professional Schools & Junior Colleges"
+  },
+  {
+   "mcc": "8299",
+   "domain": "Giáo dục",
+   "group": "Trung tâm đào tạo",
+   "nameVi": "Trung tâm đào tạo, ngoại ngữ, kỹ năng",
+   "nameEn": "Schools & Educational Services – Not Elsewhere Classified",
+   "note": "Techcombank tính học phí ở 8211, 8220, 8299"
+  },
+  {
+   "mcc": "8241",
+   "domain": "Giáo dục",
+   "group": "Trung tâm đào tạo",
+   "nameVi": "Đào tạo từ xa",
+   "nameEn": "Correspondence Schools"
+  },
+  {
+   "mcc": "8244",
+   "domain": "Giáo dục",
+   "group": "Trung tâm đào tạo",
+   "nameVi": "Trường kinh doanh, thư ký",
+   "nameEn": "Business & Secretarial Schools"
+  },
+  {
+   "mcc": "8249",
+   "domain": "Giáo dục",
+   "group": "Trung tâm đào tạo",
+   "nameVi": "Trường nghề",
+   "nameEn": "Vocational & Trade Schools"
+  },
+  {
+   "mcc": "8351",
+   "domain": "Giáo dục",
+   "group": "Mầm non",
+   "nameVi": "Nhà trẻ, mầm non",
+   "nameEn": "Child Care Services",
+   "note": "MSB, Woori, VietinBank tính vào Giáo dục; thẻ khác cần kiểm tra thể lệ"
+  },
+  {
+   "mcc": "5111",
+   "domain": "Giáo dục",
+   "group": "Sách & dụng cụ học tập",
+   "nameVi": "Văn phòng phẩm (bán buôn)",
+   "nameEn": "Stationery, Office Supplies & Printing/Writing Paper",
+   "note": "VietinBank tính vào Giáo dục"
+  },
+  {
+   "mcc": "5192",
+   "domain": "Giáo dục",
+   "group": "Sách & dụng cụ học tập",
+   "nameVi": "Sách, báo, tạp chí",
+   "nameEn": "Books, Periodicals & Newspapers",
+   "note": "VietinBank tính vào Giáo dục"
+  },
+  {
+   "mcc": "4511",
+   "domain": "Du lịch",
+   "group": "Hàng không",
+   "nameVi": "Hãng hàng không (chung)",
+   "nameEn": "Airlines & Air Carriers – Not Elsewhere Classified",
+   "note": "Vietnam Airlines, Vietjet, Bamboo thường ra mã này"
+  },
+  {
+   "mcc": "3000-3302",
+   "domain": "Du lịch",
+   "group": "Hàng không",
+   "nameVi": "Mã riêng từng hãng bay",
+   "nameEn": "Airlines (carrier-specific codes)",
+   "note": "Danh sách đầy đủ trong tài liệu Techcombank"
+  },
+  {
+   "mcc": "4582",
+   "domain": "Du lịch",
+   "group": "Hàng không",
+   "nameVi": "Sân bay, nhà ga",
+   "nameEn": "Airports, Flying Fields & Airport Terminals"
+  },
+  {
+   "mcc": "7011",
+   "domain": "Du lịch",
+   "group": "Lưu trú",
+   "nameVi": "Khách sạn, resort",
+   "nameEn": "Lodging – Hotels, Motels, Resorts"
+  },
+  {
+   "mcc": "3501-3836",
+   "domain": "Du lịch",
+   "group": "Lưu trú",
+   "nameVi": "Mã riêng chuỗi khách sạn",
+   "nameEn": "Lodging – hotel chain codes",
+   "note": "VIB tính cả nhóm 3501–3998 vào Du lịch"
+  },
+  {
+   "mcc": "7012",
+   "domain": "Du lịch",
+   "group": "Lưu trú",
+   "nameVi": "Nghỉ dưỡng chia sẻ thời gian",
+   "nameEn": "Timeshares"
+  },
+  {
+   "mcc": "7032",
+   "domain": "Du lịch",
+   "group": "Lưu trú",
+   "nameVi": "Trại thể thao, giải trí",
+   "nameEn": "Sporting & Recreational Camps",
+   "note": "Techcombank Spark tính vào Giải trí"
+  },
+  {
+   "mcc": "7033",
+   "domain": "Du lịch",
+   "group": "Lưu trú",
+   "nameVi": "Khu cắm trại",
+   "nameEn": "Trailer Parks & Campgrounds",
+   "note": "Techcombank Spark tính vào Giải trí"
+  },
+  {
+   "mcc": "4722",
+   "domain": "Du lịch",
+   "group": "Đại lý & tour",
+   "nameVi": "Đại lý du lịch, OTA, tour",
+   "nameEn": "Travel Agencies & Tour Operators",
+   "note": "Agoda, Traveloka, Airbnb (cộng đồng)"
+  },
+  {
+   "mcc": "5962",
+   "domain": "Du lịch",
+   "group": "Đại lý & tour",
+   "nameVi": "Bán dịch vụ du lịch trực tiếp",
+   "nameEn": "Direct Marketing – Travel-Related Arrangement Services"
+  },
+  {
+   "mcc": "4411",
+   "domain": "Du lịch",
+   "group": "Tàu biển",
+   "nameVi": "Du thuyền, tàu biển",
+   "nameEn": "Steamship & Cruise Lines"
+  },
+  {
+   "mcc": "7991",
+   "domain": "Du lịch",
+   "group": "Tham quan",
+   "nameVi": "Điểm tham quan, triển lãm",
+   "nameEn": "Tourist Attractions & Exhibits",
+   "note": "Techcombank Spark tính vào Giải trí"
+  },
+  {
+   "mcc": "7996",
+   "domain": "Du lịch",
+   "group": "Tham quan",
+   "nameVi": "Công viên giải trí",
+   "nameEn": "Amusement Parks, Carnivals, Circuses",
+   "note": "Vinpearl có lúc ra mã này (cộng đồng)"
+  },
+  {
+   "mcc": "3351-3500",
+   "domain": "Du lịch",
+   "group": "Thuê xe",
+   "nameVi": "Mã riêng hãng thuê xe",
+   "nameEn": "Car Rental Agencies (company-specific codes)"
+  },
+  {
+   "mcc": "6300",
+   "domain": "Bảo hiểm",
+   "group": "Bảo hiểm",
+   "nameVi": "Bán bảo hiểm, phí bảo hiểm",
+   "nameEn": "Insurance Sales, Underwriting & Premiums",
+   "note": "MSB, LPBank, VPBank tính vào Bảo hiểm"
+  },
+  {
+   "mcc": "5960",
+   "domain": "Bảo hiểm",
+   "group": "Bảo hiểm",
+   "nameVi": "Bảo hiểm bán trực tiếp / online",
+   "nameEn": "Direct Marketing – Insurance Services",
+   "note": "VPBank tính vào Bảo hiểm; Techcombank loại trừ"
+  },
+  {
+   "mcc": "6381",
+   "domain": "Bảo hiểm",
+   "group": "Bảo hiểm",
+   "nameVi": "Phí bảo hiểm (Mastercard)",
+   "nameEn": "Insurance Premiums",
+   "note": "LPBank tính vào Bảo hiểm"
+  },
+  {
+   "mcc": "6399",
+   "domain": "Bảo hiểm",
+   "group": "Bảo hiểm",
+   "nameVi": "Bảo hiểm khác (Mastercard)",
+   "nameEn": "Insurance – Not Elsewhere Classified",
+   "note": "Cần xác minh"
+  },
+  {
+   "mcc": "4829",
+   "domain": "Loại trừ",
+   "group": "Ví & chuyển tiền",
+   "nameVi": "Chuyển tiền, nạp ví điện tử",
+   "nameEn": "Money Orders / Wire Transfer",
+   "note": "Hầu hết thẻ không hoàn"
+  },
+  {
+   "mcc": "6012",
+   "domain": "Loại trừ",
+   "group": "Ví & chuyển tiền",
+   "nameVi": "Tổ chức tài chính (trả nợ)",
+   "nameEn": "Financial Institutions – Merchandise, Services",
+   "note": "HSBC loại trừ"
+  },
+  {
+   "mcc": "5812",
+   "domain": "Khác",
+   "group": "Ăn uống",
+   "nameVi": "Nhà hàng",
+   "nameEn": "Eating Places, Restaurants"
+  },
+  {
+   "mcc": "5813",
+   "domain": "Khác",
+   "group": "Ăn uống",
+   "nameVi": "Quán bar, pub",
+   "nameEn": "Drinking Places (Bars, Taverns)"
+  },
+  {
+   "mcc": "5814",
+   "domain": "Khác",
+   "group": "Ăn uống",
+   "nameVi": "Đồ ăn nhanh, cà phê",
+   "nameEn": "Fast Food Restaurants"
+  }
+ ],
+ "merchants": [
+  {
+   "id": 1,
+   "brand": "WinMart / WinMart+",
+   "aliases": [
+    "winmart",
+    "winmart+",
+    "vinmart"
+   ],
+   "domain": "Mua sắm",
+   "mcc": "5411",
+   "confidence": "Trung bình",
+   "channel": "Tại quầy",
+   "note": "Techcombank loại WinMart/WinMart+ khỏi CT hoàn tiền siêu thị (loại theo tên cửa hàng)",
+   "sources": "S6, S11",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 2,
+   "brand": "Co.opmart / Co.opXtra",
+   "aliases": [
+    "coopmart",
+    "co.op",
+    "coopxtra"
+   ],
+   "domain": "Mua sắm",
+   "mcc": "5411",
+   "confidence": "Trung bình",
+   "channel": "Tại quầy",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 3,
+   "brand": "Bách Hóa Xanh",
+   "aliases": [
+    "bhx",
+    "bach hoa xanh"
+   ],
+   "domain": "Mua sắm",
+   "mcc": "5411",
+   "confidence": "Trung bình",
+   "channel": "Tại quầy",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 4,
+   "brand": "GO! (Big C cũ)",
+   "aliases": [
+    "go",
+    "big c",
+    "bigc"
+   ],
+   "domain": "Mua sắm",
+   "mcc": "5411",
+   "confidence": "Trung bình",
+   "channel": "Tại quầy",
+   "note": "Big C đã đổi tên thành GO!",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 5,
+   "brand": "AEON (siêu thị)",
+   "aliases": [
+    "aeon",
+    "aeon mall"
+   ],
+   "domain": "Mua sắm",
+   "mcc": "5411",
+   "confidence": "Trung bình",
+   "channel": "Tại quầy",
+   "note": "Gian hàng trong AEON Mall có MCC riêng",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 6,
+   "brand": "Circle K",
+   "aliases": [
+    "circlek"
+   ],
+   "domain": "Mua sắm",
+   "mcc": "5411",
+   "altMcc": "5499",
+   "confidence": "Trung bình",
+   "channel": "Tại quầy",
+   "note": "Cửa hàng tiện lợi thường là 5499 — cần xác minh",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 7,
+   "brand": "GS25",
+   "aliases": [
+    "gs 25"
+   ],
+   "domain": "Mua sắm",
+   "mcc": "5499",
+   "altMcc": "5411",
+   "confidence": "Trung bình",
+   "channel": "Tại quầy",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 8,
+   "brand": "Shopee",
+   "aliases": [
+    "shopee food",
+    "shopeepay"
+   ],
+   "domain": "Mua sắm",
+   "mcc": "7278",
+   "altMcc": "5262",
+   "confidence": "Thấp",
+   "channel": "Online",
+   "note": "Cộng đồng ghi 7278 hoặc 5262; Shopee Singapore là 5331",
+   "sources": "S6, S8, S14",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 9,
+   "brand": "Lazada",
+   "aliases": [],
+   "domain": "Mua sắm",
+   "mcc": "5411",
+   "altMcc": "4814",
+   "confidence": "Thấp",
+   "channel": "Online",
+   "note": "Lazada Singapore là 5311; dữ liệu VN chưa chắc",
+   "sources": "S6, S8, S14",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 10,
+   "brand": "TikTok Shop",
+   "aliases": [
+    "tiktok"
+   ],
+   "domain": "Mua sắm",
+   "mcc": "7311",
+   "altMcc": "5399",
+   "confidence": "Thấp",
+   "channel": "Online",
+   "note": "7311 (quảng cáo) bị nhiều thẻ loại trừ",
+   "sources": "S6, S14",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 11,
+   "brand": "Thế Giới Di Động",
+   "aliases": [
+    "tgdd",
+    "thegioididong",
+    "the gioi di dong"
+   ],
+   "domain": "Mua sắm",
+   "mcc": "5732",
+   "altMcc": "4812",
+   "confidence": "Trung bình",
+   "channel": "Tại quầy",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 12,
+   "brand": "Điện Máy Xanh",
+   "aliases": [
+    "dmx",
+    "dienmayxanh"
+   ],
+   "domain": "Mua sắm",
+   "mcc": "5732",
+   "altMcc": "4812",
+   "confidence": "Trung bình",
+   "channel": "Tại quầy",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 13,
+   "brand": "FPT Shop",
+   "aliases": [
+    "fptshop"
+   ],
+   "domain": "Mua sắm",
+   "mcc": "5732",
+   "altMcc": "5411",
+   "confidence": "Thấp",
+   "channel": "Tại quầy",
+   "note": "Tùy chi nhánh",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 14,
+   "brand": "Long Châu",
+   "aliases": [
+    "long chau",
+    "fpt long chau"
+   ],
+   "domain": "Mua sắm",
+   "mcc": "5912",
+   "confidence": "Trung bình",
+   "channel": "Tại quầy",
+   "note": "Nhà thuốc — nhiều thẻ tính vào Y tế",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 15,
+   "brand": "An Khang",
+   "aliases": [
+    "nha thuoc an khang"
+   ],
+   "domain": "Mua sắm",
+   "mcc": "5912",
+   "confidence": "Trung bình",
+   "channel": "Tại quầy",
+   "note": "Nhà thuốc",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 16,
+   "brand": "Guardian",
+   "aliases": [],
+   "domain": "Mua sắm",
+   "mcc": "5912",
+   "confidence": "Trung bình",
+   "channel": "Tại quầy",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 17,
+   "brand": "Watsons",
+   "aliases": [],
+   "domain": "Mua sắm",
+   "mcc": "5977",
+   "confidence": "Trung bình",
+   "channel": "Tại quầy",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 18,
+   "brand": "Grab (GrabBike / GrabCar)",
+   "aliases": [
+    "grab",
+    "grabbike",
+    "grabcar"
+   ],
+   "domain": "Di chuyển",
+   "mcc": "4121",
+   "altMcc": "5499",
+   "confidence": "Cao",
+   "channel": "App",
+   "note": "Một số giao dịch ra 5499",
+   "sources": "S6, S9",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 19,
+   "brand": "Nạp ví MoMo / ZaloPay / VNPay",
+   "aliases": [
+    "momo",
+    "zalopay",
+    "vnpay",
+    "nap vi"
+   ],
+   "domain": "Loại trừ",
+   "mcc": "4829",
+   "altMcc": "6012",
+   "confidence": "Trung bình",
+   "channel": "App",
+   "note": "Thường không được hoàn",
+   "sources": "S1, S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 20,
+   "brand": "Vietnam Airlines",
+   "aliases": [
+    "vna",
+    "vietnamairlines"
+   ],
+   "domain": "Du lịch",
+   "mcc": "4511",
+   "confidence": "Trung bình",
+   "channel": "Online / phòng vé",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 21,
+   "brand": "Vietjet Air",
+   "aliases": [
+    "vietjet"
+   ],
+   "domain": "Du lịch",
+   "mcc": "4511",
+   "confidence": "Trung bình",
+   "channel": "Online / phòng vé",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 22,
+   "brand": "Bamboo Airways",
+   "aliases": [
+    "bamboo"
+   ],
+   "domain": "Du lịch",
+   "mcc": "4511",
+   "confidence": "Trung bình",
+   "channel": "Online",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 23,
+   "brand": "Agoda",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "4722",
+   "confidence": "Trung bình",
+   "channel": "Online",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 24,
+   "brand": "Traveloka",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "4722",
+   "confidence": "Trung bình",
+   "channel": "Online",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 25,
+   "brand": "Booking.com",
+   "aliases": [
+    "booking"
+   ],
+   "domain": "Du lịch",
+   "mcc": "4722",
+   "altMcc": "4121",
+   "confidence": "Thấp",
+   "channel": "Online",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 26,
+   "brand": "Airbnb",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "4722",
+   "confidence": "Trung bình",
+   "channel": "Online",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 27,
+   "brand": "Vinpearl",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "7996",
+   "altMcc": "7011",
+   "confidence": "Trung bình",
+   "channel": "Tại quầy / online",
+   "note": "Vui chơi thường 7996, lưu trú 7011",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 28,
+   "brand": "Khách sạn (đặt trên web khách sạn)",
+   "aliases": [
+    "khach san",
+    "hotel",
+    "resort"
+   ],
+   "domain": "Du lịch",
+   "mcc": "7011",
+   "confidence": "Trung bình",
+   "channel": "Online",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 29,
+   "brand": "Hilton",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "3504",
+   "altMcc": "7011",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Tại quầy",
+   "note": "Khách sạn ở VN có thể ra 7011 tùy POS",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 30,
+   "brand": "Marriott",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "3509",
+   "altMcc": "7011",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Tại quầy",
+   "note": "Khách sạn ở VN có thể ra 7011 tùy POS",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 31,
+   "brand": "Courtyard by Marriott",
+   "aliases": [
+    "courtyard"
+   ],
+   "domain": "Du lịch",
+   "mcc": "3690",
+   "altMcc": "7011",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Tại quầy",
+   "note": "Khách sạn ở VN có thể ra 7011 tùy POS",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 32,
+   "brand": "Sheraton",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "3503",
+   "altMcc": "7011",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Tại quầy",
+   "note": "Khách sạn ở VN có thể ra 7011 tùy POS",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 33,
+   "brand": "InterContinental",
+   "aliases": [
+    "intercon"
+   ],
+   "domain": "Du lịch",
+   "mcc": "3512",
+   "altMcc": "7011",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Tại quầy",
+   "note": "Khách sạn ở VN có thể ra 7011 tùy POS",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 34,
+   "brand": "Crowne Plaza",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "3750",
+   "altMcc": "7011",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Tại quầy",
+   "note": "Khách sạn ở VN có thể ra 7011 tùy POS",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 35,
+   "brand": "Sofitel",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "3641",
+   "altMcc": "7011",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Tại quầy",
+   "note": "Khách sạn ở VN có thể ra 7011 tùy POS",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 36,
+   "brand": "Novotel",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "3642",
+   "altMcc": "7011",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Tại quầy",
+   "note": "Khách sạn ở VN có thể ra 7011 tùy POS",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 37,
+   "brand": "Pullman",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "3519",
+   "altMcc": "7011",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Tại quầy",
+   "note": "Khách sạn ở VN có thể ra 7011 tùy POS",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 38,
+   "brand": "Hyatt",
+   "aliases": [
+    "park hyatt",
+    "grand hyatt"
+   ],
+   "domain": "Du lịch",
+   "mcc": "3640",
+   "altMcc": "7011",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Tại quầy",
+   "note": "Khách sạn ở VN có thể ra 7011 tùy POS",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 39,
+   "brand": "Shangri-La",
+   "aliases": [
+    "shangrila"
+   ],
+   "domain": "Du lịch",
+   "mcc": "3545",
+   "altMcc": "7011",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Tại quầy",
+   "note": "Khách sạn ở VN có thể ra 7011 tùy POS",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 40,
+   "brand": "Mövenpick",
+   "aliases": [
+    "movenpick"
+   ],
+   "domain": "Du lịch",
+   "mcc": "3612",
+   "altMcc": "7011",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Tại quầy",
+   "note": "Khách sạn ở VN có thể ra 7011 tùy POS",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 41,
+   "brand": "Singapore Airlines",
+   "aliases": [
+    "sia"
+   ],
+   "domain": "Du lịch",
+   "mcc": "3075",
+   "altMcc": "4511",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Online",
+   "note": "Đặt qua đại lý có thể ra 4722",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 42,
+   "brand": "Thai Airways",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "3077",
+   "altMcc": "4511",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Online",
+   "note": "Đặt qua đại lý có thể ra 4722",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 43,
+   "brand": "Korean Air",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "3082",
+   "altMcc": "4511",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Online",
+   "note": "Đặt qua đại lý có thể ra 4722",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 44,
+   "brand": "Asiana Airlines",
+   "aliases": [
+    "asiana"
+   ],
+   "domain": "Du lịch",
+   "mcc": "3098",
+   "altMcc": "4511",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Online",
+   "note": "Đặt qua đại lý có thể ra 4722",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 45,
+   "brand": "Cathay Pacific",
+   "aliases": [
+    "cathay"
+   ],
+   "domain": "Du lịch",
+   "mcc": "3099",
+   "altMcc": "4511",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Online",
+   "note": "Đặt qua đại lý có thể ra 4722",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 46,
+   "brand": "Malaysia Airlines",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "3100",
+   "altMcc": "4511",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Online",
+   "note": "Đặt qua đại lý có thể ra 4722",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 47,
+   "brand": "Japan Airlines",
+   "aliases": [
+    "jal"
+   ],
+   "domain": "Du lịch",
+   "mcc": "3006",
+   "altMcc": "4511",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Online",
+   "note": "Đặt qua đại lý có thể ra 4722",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 48,
+   "brand": "All Nippon Airways (ANA)",
+   "aliases": [
+    "ana"
+   ],
+   "domain": "Du lịch",
+   "mcc": "3161",
+   "altMcc": "4511",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Online",
+   "note": "Đặt qua đại lý có thể ra 4722",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 49,
+   "brand": "EVA Air",
+   "aliases": [
+    "eva"
+   ],
+   "domain": "Du lịch",
+   "mcc": "3084",
+   "altMcc": "4511",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Online",
+   "note": "Đặt qua đại lý có thể ra 4722",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 50,
+   "brand": "China Airlines",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "3078",
+   "altMcc": "4511",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Online",
+   "note": "Đặt qua đại lý có thể ra 4722",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 51,
+   "brand": "Qatar Airways",
+   "aliases": [
+    "qatar"
+   ],
+   "domain": "Du lịch",
+   "mcc": "3136",
+   "altMcc": "4511",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Online",
+   "note": "Đặt qua đại lý có thể ra 4722",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 52,
+   "brand": "Emirates",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "3026",
+   "altMcc": "4511",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Online",
+   "note": "Đặt qua đại lý có thể ra 4722",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 53,
+   "brand": "Turkish Airlines",
+   "aliases": [
+    "turkish"
+   ],
+   "domain": "Du lịch",
+   "mcc": "3047",
+   "altMcc": "4511",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Online",
+   "note": "Đặt qua đại lý có thể ra 4722",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 54,
+   "brand": "Jetstar",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "3079",
+   "altMcc": "4511",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Online",
+   "note": "Đặt qua đại lý có thể ra 4722",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 55,
+   "brand": "Cebu Pacific",
+   "aliases": [
+    "cebu"
+   ],
+   "domain": "Du lịch",
+   "mcc": "3072",
+   "altMcc": "4511",
+   "confidence": "Cao (mã chuẩn)",
+   "channel": "Online",
+   "note": "Đặt qua đại lý có thể ra 4722",
+   "sources": "S1",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 56,
+   "brand": "Đóng phí bảo hiểm qua ví (MoMo / ZaloPay / VNPay)",
+   "aliases": [
+    "bao hiem qua vi"
+   ],
+   "domain": "Bảo hiểm",
+   "mcc": "4829",
+   "altMcc": "6012",
+   "confidence": "Thấp",
+   "channel": "App",
+   "note": "Đi qua ví thì ra MCC của ví, không phải 6300 — thường mất hoàn tiền",
+   "sources": "S6",
+   "recordedAt": "2026-12-01"
+  },
+  {
+   "id": 57,
+   "brand": "Be (xe công nghệ)",
+   "aliases": [
+    "be",
+    "bebike",
+    "becar"
+   ],
+   "domain": "Di chuyển",
+   "mcc": "4121",
+   "confidence": "Cao",
+   "channel": "App",
+   "note": "beFood tùy mã đăng ký (5812/5814)",
+   "sources": "S9",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 58,
+   "brand": "Xanh SM",
+   "aliases": [
+    "xanhsm",
+    "xanh sm",
+    "gsm"
+   ],
+   "domain": "Di chuyển",
+   "mcc": "4121",
+   "confidence": "Cao",
+   "channel": "App",
+   "sources": "S9",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 59,
+   "brand": "Mai Linh Taxi",
+   "aliases": [
+    "mai linh"
+   ],
+   "domain": "Di chuyển",
+   "mcc": "4121",
+   "confidence": "Suy luận",
+   "channel": "Tại xe / app",
+   "note": "Theo mã ngành taxi; chưa có giao dịch thực tế",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 60,
+   "brand": "Vinasun Taxi",
+   "aliases": [
+    "vinasun"
+   ],
+   "domain": "Di chuyển",
+   "mcc": "4121",
+   "confidence": "Suy luận",
+   "channel": "Tại xe / app",
+   "note": "Theo mã ngành taxi; chưa có giao dịch thực tế",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 61,
+   "brand": "Petrolimex",
+   "aliases": [
+    "xang petrolimex"
+   ],
+   "domain": "Di chuyển",
+   "mcc": "5541",
+   "altMcc": "5542",
+   "confidence": "Trung bình",
+   "channel": "Tại quầy",
+   "note": "Trả qua MoMo/QR có thể không được tính",
+   "sources": "S10, S11",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 62,
+   "brand": "PV Oil",
+   "aliases": [
+    "pvoil"
+   ],
+   "domain": "Di chuyển",
+   "mcc": "5541",
+   "altMcc": "5542",
+   "confidence": "Suy luận",
+   "channel": "Tại quầy",
+   "note": "Như Petrolimex; chưa có giao dịch thực tế",
+   "sources": "S10, S11",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 63,
+   "brand": "Trạm sạc VinFast (V-Green)",
+   "aliases": [
+    "vinfast",
+    "v-green",
+    "sac xe dien"
+   ],
+   "domain": "Di chuyển",
+   "mcc": "5552",
+   "confidence": "Suy luận",
+   "channel": "App / tại trạm",
+   "note": "Techcombank tính 5552 vào nhóm Xăng dầu",
+   "sources": "S11",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 64,
+   "brand": "VETC / ePass (thu phí không dừng)",
+   "aliases": [
+    "vetc",
+    "epass",
+    "etc"
+   ],
+   "domain": "Di chuyển",
+   "mcc": "4784",
+   "altMcc": "4829",
+   "confidence": "Thấp",
+   "channel": "App",
+   "note": "Nạp qua ví ra MCC của ví (thường bị loại trừ)",
+   "sources": "S3, S6",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 65,
+   "brand": "Metro số 1 Bến Thành – Suối Tiên",
+   "aliases": [
+    "metro",
+    "metro so 1"
+   ],
+   "domain": "Di chuyển",
+   "mcc": "4111",
+   "confidence": "Suy luận",
+   "channel": "Chạm thẻ tại cổng",
+   "note": "HSBC và Techcombank có ưu đãi riêng cho tuyến này",
+   "sources": "S12",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 66,
+   "brand": "Tiki",
+   "aliases": [],
+   "domain": "Mua sắm",
+   "mcc": "5262",
+   "confidence": "Thấp",
+   "channel": "Online",
+   "sources": "S14",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 67,
+   "brand": "Lotte Mart",
+   "aliases": [
+    "lotte"
+   ],
+   "domain": "Mua sắm",
+   "mcc": "5411",
+   "confidence": "Trung bình",
+   "channel": "Tại quầy",
+   "note": "Chỉ khu bách hóa tự chọn; gian hàng thuê lại có MCC riêng",
+   "sources": "S15",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 68,
+   "brand": "Emart",
+   "aliases": [
+    "e-mart"
+   ],
+   "domain": "Mua sắm",
+   "mcc": "5411",
+   "confidence": "Suy luận",
+   "channel": "Tại quầy",
+   "note": "Theo mã ngành siêu thị",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 69,
+   "brand": "MM Mega Market",
+   "aliases": [
+    "mega market",
+    "metro cash"
+   ],
+   "domain": "Mua sắm",
+   "mcc": "5300",
+   "altMcc": "5411",
+   "confidence": "Suy luận",
+   "channel": "Tại quầy",
+   "note": "Mô hình bán sỉ; có thể ra 5300 hoặc 5411",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 70,
+   "brand": "Uniqlo",
+   "aliases": [],
+   "domain": "Mua sắm",
+   "mcc": "5651",
+   "altMcc": "5691",
+   "confidence": "Suy luận",
+   "channel": "Tại quầy / online",
+   "note": "Theo mã ngành thời trang",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 71,
+   "brand": "Zara",
+   "aliases": [],
+   "domain": "Mua sắm",
+   "mcc": "5651",
+   "altMcc": "5621",
+   "confidence": "Suy luận",
+   "channel": "Tại quầy",
+   "note": "Theo mã ngành thời trang",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 72,
+   "brand": "H&M",
+   "aliases": [
+    "hm",
+    "h&m"
+   ],
+   "domain": "Mua sắm",
+   "mcc": "5651",
+   "altMcc": "5691",
+   "confidence": "Suy luận",
+   "channel": "Tại quầy",
+   "note": "Theo mã ngành thời trang",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 73,
+   "brand": "Yody",
+   "aliases": [],
+   "domain": "Mua sắm",
+   "mcc": "5651",
+   "altMcc": "5691",
+   "confidence": "Suy luận",
+   "channel": "Tại quầy / online",
+   "note": "Theo mã ngành thời trang",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 74,
+   "brand": "Canifa",
+   "aliases": [],
+   "domain": "Mua sắm",
+   "mcc": "5651",
+   "altMcc": "5641",
+   "confidence": "Suy luận",
+   "channel": "Tại quầy / online",
+   "note": "Theo mã ngành thời trang",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 75,
+   "brand": "Nike / Adidas",
+   "aliases": [
+    "nike",
+    "adidas"
+   ],
+   "domain": "Mua sắm",
+   "mcc": "5655",
+   "altMcc": "5661",
+   "confidence": "Suy luận",
+   "channel": "Tại quầy",
+   "note": "Theo mã ngành đồ thể thao / giày",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 76,
+   "brand": "PNJ",
+   "aliases": [],
+   "domain": "Mua sắm",
+   "mcc": "5944",
+   "altMcc": "5094",
+   "confidence": "Suy luận",
+   "channel": "Tại quầy",
+   "note": "Nhóm trang sức hay bị loại trừ",
+   "sources": "S13",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 77,
+   "brand": "Hasaki",
+   "aliases": [],
+   "domain": "Mua sắm",
+   "mcc": "5977",
+   "confidence": "Suy luận",
+   "channel": "Tại quầy / online",
+   "note": "Theo mã ngành mỹ phẩm",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 78,
+   "brand": "CellphoneS",
+   "aliases": [
+    "cellphones"
+   ],
+   "domain": "Mua sắm",
+   "mcc": "5732",
+   "altMcc": "4812",
+   "confidence": "Suy luận",
+   "channel": "Tại quầy",
+   "note": "Theo mã ngành điện tử",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 79,
+   "brand": "Nguyễn Kim",
+   "aliases": [
+    "nguyen kim"
+   ],
+   "domain": "Mua sắm",
+   "mcc": "5732",
+   "altMcc": "5722",
+   "confidence": "Suy luận",
+   "channel": "Tại quầy",
+   "note": "Theo mã ngành điện máy",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 80,
+   "brand": "Vinschool",
+   "aliases": [],
+   "domain": "Giáo dục",
+   "mcc": "8211",
+   "confidence": "Trung bình",
+   "channel": "POS tại trường",
+   "note": "Techcombank nhận diện Vinschool theo mã đơn vị chấp nhận thẻ",
+   "sources": "S19",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 81,
+   "brand": "RMIT Việt Nam",
+   "aliases": [
+    "rmit"
+   ],
+   "domain": "Giáo dục",
+   "mcc": "8220",
+   "confidence": "Suy luận",
+   "channel": "Quầy thu ngân / online",
+   "note": "Đóng qua quầy Vietcombank là chuyển khoản — không tính chi tiêu thẻ",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 82,
+   "brand": "BUV (British University Vietnam)",
+   "aliases": [
+    "buv"
+   ],
+   "domain": "Giáo dục",
+   "mcc": "8220",
+   "confidence": "Suy luận",
+   "channel": "Quầy / online",
+   "note": "Theo mã ngành đại học",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 83,
+   "brand": "ILA",
+   "aliases": [],
+   "domain": "Giáo dục",
+   "mcc": "8299",
+   "confidence": "Suy luận",
+   "channel": "Tại trung tâm",
+   "note": "Trung tâm ngoại ngữ thường là 8299",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 84,
+   "brand": "VUS",
+   "aliases": [],
+   "domain": "Giáo dục",
+   "mcc": "8299",
+   "confidence": "Suy luận",
+   "channel": "Tại trung tâm",
+   "note": "Trung tâm ngoại ngữ thường là 8299",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 85,
+   "brand": "Apollo English",
+   "aliases": [
+    "apollo"
+   ],
+   "domain": "Giáo dục",
+   "mcc": "8299",
+   "confidence": "Suy luận",
+   "channel": "Tại trung tâm",
+   "note": "Trung tâm ngoại ngữ thường là 8299",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 86,
+   "brand": "IDP / British Council (thi IELTS)",
+   "aliases": [
+    "ielts",
+    "idp",
+    "british council"
+   ],
+   "domain": "Giáo dục",
+   "mcc": "8299",
+   "confidence": "Suy luận",
+   "channel": "Online",
+   "note": "Phí thi có thể ghi nhận ở nước ngoài",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 87,
+   "brand": "Coursera / Udemy",
+   "aliases": [
+    "coursera",
+    "udemy"
+   ],
+   "domain": "Giáo dục",
+   "mcc": "8299",
+   "altMcc": "5817",
+   "confidence": "Thấp",
+   "channel": "Online (nước ngoài)",
+   "note": "Có thể ra mã hàng số 5815–5818; giao dịch ngoại tệ",
+   "sources": "S1",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 88,
+   "brand": "Prudential",
+   "aliases": [
+    "pru"
+   ],
+   "domain": "Bảo hiểm",
+   "mcc": "6300",
+   "confidence": "Suy luận",
+   "channel": "Cổng PRU / MyVIB / POS",
+   "note": "VIB chỉ tính khi chủ thẻ trùng tên bên mua bảo hiểm",
+   "sources": "S20",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 89,
+   "brand": "Manulife",
+   "aliases": [],
+   "domain": "Bảo hiểm",
+   "mcc": "6300",
+   "confidence": "Suy luận",
+   "channel": "Cổng hãng",
+   "note": "Đóng qua MoMo/ZaloPay ra MCC ví",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 90,
+   "brand": "AIA",
+   "aliases": [],
+   "domain": "Bảo hiểm",
+   "mcc": "6300",
+   "confidence": "Suy luận",
+   "channel": "Cổng hãng / AIA+",
+   "note": "Đóng qua ví ra MCC ví",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 91,
+   "brand": "Dai-ichi Life",
+   "aliases": [
+    "daiichi"
+   ],
+   "domain": "Bảo hiểm",
+   "mcc": "6300",
+   "confidence": "Suy luận",
+   "channel": "Cổng hãng",
+   "note": "Đóng qua ví ra MCC ví",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 92,
+   "brand": "FWD",
+   "aliases": [],
+   "domain": "Bảo hiểm",
+   "mcc": "6300",
+   "altMcc": "5960",
+   "confidence": "Suy luận",
+   "channel": "Online",
+   "note": "Bán online có thể ra 5960 (Techcombank loại trừ)",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 93,
+   "brand": "Generali",
+   "aliases": [],
+   "domain": "Bảo hiểm",
+   "mcc": "6300",
+   "confidence": "Suy luận",
+   "channel": "Cổng hãng",
+   "note": "Đóng qua ví ra MCC ví",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 94,
+   "brand": "Bảo Việt",
+   "aliases": [
+    "bao viet",
+    "baoviet"
+   ],
+   "domain": "Bảo hiểm",
+   "mcc": "6300",
+   "confidence": "Suy luận",
+   "channel": "Quầy / online",
+   "note": "Đóng qua ví ra MCC ví",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 95,
+   "brand": "PVI",
+   "aliases": [],
+   "domain": "Bảo hiểm",
+   "mcc": "6300",
+   "altMcc": "5960",
+   "confidence": "Suy luận",
+   "channel": "Quầy / online",
+   "note": "Bảo hiểm xe, du lịch mua online có thể ra 5960",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 96,
+   "brand": "Vietravel",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "4722",
+   "confidence": "Suy luận",
+   "channel": "Văn phòng / online",
+   "sources": "S27",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 97,
+   "brand": "Saigontourist",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "4722",
+   "confidence": "Suy luận",
+   "channel": "Văn phòng / online",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 98,
+   "brand": "VNA Holidays",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "4722",
+   "altMcc": "4511",
+   "confidence": "Suy luận",
+   "channel": "Online",
+   "note": "Combo vé + khách sạn của Vietnam Airlines",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 99,
+   "brand": "Trip.com",
+   "aliases": [
+    "trip"
+   ],
+   "domain": "Du lịch",
+   "mcc": "4722",
+   "confidence": "Suy luận",
+   "channel": "Online",
+   "note": "Có thể ghi nhận là giao dịch nước ngoài",
+   "sources": "S29",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 100,
+   "brand": "Klook",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "4722",
+   "confidence": "Suy luận",
+   "channel": "Online",
+   "note": "Có thể ghi nhận là giao dịch nước ngoài",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 101,
+   "brand": "Expedia",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "4722",
+   "confidence": "Suy luận",
+   "channel": "Online",
+   "note": "Có thể ghi nhận là giao dịch nước ngoài",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 102,
+   "brand": "Vexere",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "4722",
+   "altMcc": "4131",
+   "confidence": "Suy luận",
+   "channel": "Online",
+   "note": "Đại lý vé xe/tàu",
+   "sources": "S28",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 103,
+   "brand": "Đường sắt Việt Nam (dsvn.vn)",
+   "aliases": [
+    "dsvn",
+    "duong sat",
+    "tau hoa"
+   ],
+   "domain": "Du lịch",
+   "mcc": "4112",
+   "confidence": "Suy luận",
+   "channel": "Online / nhà ga",
+   "note": "Techcombank Signature tính 4112 vào Du lịch",
+   "sources": "S1",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 104,
+   "brand": "FUTA / Phương Trang",
+   "aliases": [
+    "futa",
+    "phuong trang"
+   ],
+   "domain": "Di chuyển",
+   "mcc": "4131",
+   "confidence": "Suy luận",
+   "channel": "App / quầy",
+   "note": "Mã xe khách",
+   "sources": "S1",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 105,
+   "brand": "Sun World",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "7996",
+   "altMcc": "7991",
+   "confidence": "Suy luận",
+   "channel": "Tại cổng / online",
+   "note": "Techcombank Spark tính 7996 vào Giải trí",
+   "sources": "S25",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 106,
+   "brand": "VinWonders",
+   "aliases": [],
+   "domain": "Du lịch",
+   "mcc": "7996",
+   "confidence": "Suy luận",
+   "channel": "Tại cổng / online",
+   "sources": "S6, S25",
+   "recordedAt": "2026-12-02"
+  },
+  {
+   "id": 107,
+   "brand": "Mường Thanh",
+   "aliases": [
+    "muong thanh"
+   ],
+   "domain": "Du lịch",
+   "mcc": "7011",
+   "confidence": "Suy luận",
+   "channel": "Tại quầy / online",
+   "note": "Chuỗi nội địa, không có mã chuỗi riêng",
+   "recordedAt": "2026-12-02"
+  }
+ ],
+ "cards": [
+  {
+   "id": "tcb-spark",
+   "bank": "Techcombank",
+   "name": "Techcombank Spark",
+   "network": "Mastercard Platinum",
+   "benefit": "Hoàn điểm U-Point theo nhóm tự chọn",
+   "annualFee": "699.000",
+   "feeWaiver": "Hoàn năm đầu nếu chi ≥1,5 triệu trong 30 ngày; từ năm 2 hoàn nếu năm trước chi ≥120 triệu",
+   "fxFee": "2,59%",
+   "status": "Đang phát hành",
+   "url": "https://techcombank.com/khach-hang-ca-nhan/chi-tieu/the/the-tin-dung/techcombank-spark"
+  },
+  {
+   "id": "tcb-everyday",
+   "bank": "Techcombank",
+   "name": "Techcombank Everyday",
+   "network": "Visa",
+   "benefit": "Hoàn điểm mua sắm online",
+   "annualFee": "599.000",
+   "feeWaiver": "Hoàn năm đầu nếu chi ≥1,5 triệu trong 30 ngày",
+   "fxFee": "2,95%",
+   "status": "Đang phát hành",
+   "url": "https://techcombank.com/khach-hang-ca-nhan/chi-tieu/the/the-tin-dung"
+  },
+  {
+   "id": "tcb-style",
+   "bank": "Techcombank",
+   "name": "Techcombank Style",
+   "network": "Visa",
+   "benefit": "Hoàn điểm TMĐT",
+   "annualFee": "899.000",
+   "feeWaiver": "Thẻ hiện hữu",
+   "fxFee": "2,59%",
+   "status": "Ngưng phát hành",
+   "url": "https://techcombank.com/khach-hang-ca-nhan/chi-tieu/the/the-tin-dung"
+  },
+  {
+   "id": "tcb-visa-eco",
+   "bank": "Techcombank",
+   "name": "Techcombank Visa Eco",
+   "network": "Visa",
+   "benefit": "Hoàn điểm bảo hiểm, giáo dục",
+   "annualFee": "599.000",
+   "feeWaiver": "Miễn phí theo thể lệ",
+   "status": "Đang phát hành",
+   "url": "https://techcombank.com/thong-tin/blog/the-tin-dung-techcombank-visa-eco"
+  },
+  {
+   "id": "tcb-visa-signature",
+   "bank": "Techcombank",
+   "name": "Techcombank Visa Signature",
+   "network": "Visa Signature",
+   "benefit": "Hoàn tiền theo lĩnh vực",
+   "annualFee": "1.499.000",
+   "feeWaiver": "Miễn cho Priority/Private; KH khác hoàn năm đầu nếu chi ≥5 triệu trong 30 ngày",
+   "fxFee": "1,1%",
+   "status": "Đang phát hành",
+   "url": "https://techcombank.com/khach-hang-ca-nhan/chi-tieu/the/the-tin-dung/techcombank-visa-signature"
+  },
+  {
+   "id": "tcb-priority-signature",
+   "bank": "Techcombank",
+   "name": "Techcombank Priority Visa Signature",
+   "network": "Visa Signature",
+   "benefit": "Hoàn tiền theo lĩnh vực",
+   "annualFee": "Miễn phí (hội viên Priority)",
+   "feeWaiver": "Chỉ cho hội viên Priority",
+   "fxFee": "1,1%",
+   "status": "Đang phát hành",
+   "url": "https://techcombank.com/khach-hang-ca-nhan/chi-tieu/the/the-tin-dung/techcombank-priority-visa-signature"
+  },
+  {
+   "id": "tcb-vna-platinum",
+   "bank": "Techcombank",
+   "name": "Vietnam Airlines Techcombank Visa Platinum",
+   "network": "Visa Platinum",
+   "benefit": "Tích dặm Bông Sen Vàng (không hoàn tiền)",
+   "annualFee": "990.000",
+   "feeWaiver": "Hoàn năm đầu nếu chi ≥3 triệu trong 30 ngày",
+   "fxFee": "2,59%",
+   "status": "Đang phát hành",
+   "url": "https://techcombank.com/khach-hang-ca-nhan/chi-tieu/the/the-tin-dung"
+  },
+  {
+   "id": "vib-one-gold",
+   "bank": "VIB",
+   "name": "VIB One Card – Gold",
+   "network": "Hạng Gold",
+   "benefit": "Hoàn tiền theo danh mục tự chọn (1/5)",
+   "annualFee": "999.000",
+   "feeWaiver": "Miễn cho KH Premier; hoàn phí năm đầu theo CT mở thẻ",
+   "fxFee": "Theo biểu phí",
+   "status": "Đang phát hành",
+   "url": "https://www.vib.com.vn/vn/the-tin-dung/vib-one-card"
+  },
+  {
+   "id": "vib-one-platinum",
+   "bank": "VIB",
+   "name": "VIB One Card – Platinum",
+   "network": "Hạng Platinum",
+   "benefit": "Hoàn tiền theo danh mục tự chọn (2/5)",
+   "annualFee": "1.999.000",
+   "feeWaiver": "Miễn cho KH Priority",
+   "fxFee": "3%",
+   "status": "Đang phát hành",
+   "url": "https://www.vib.com.vn/vn/the-tin-dung/vib-one-card"
+  },
+  {
+   "id": "vib-one-signature",
+   "bank": "VIB",
+   "name": "VIB One Card – Signature",
+   "network": "Hạng Signature",
+   "benefit": "Hoàn tiền theo danh mục tự chọn (3/5)",
+   "annualFee": "2.999.000",
+   "feeWaiver": "Hoàn phí theo số dư & chi tiêu năm (tối đa 3 triệu)",
+   "fxFee": "0% trong 3 kỳ đầu, sau đó 1%",
+   "status": "Đang phát hành",
+   "url": "https://www.vib.com.vn/vn/the-tin-dung/vib-one-card"
+  },
+  {
+   "id": "vib-max-card",
+   "bank": "VIB",
+   "name": "VIB Max Card",
+   "network": "Gói hội viên",
+   "benefit": "Hoàn tiền theo gói hội viên + danh mục",
+   "annualFee": "Miễn phí thường niên (thu phí hội viên)",
+   "feeWaiver": "Hoàn phí hội viên nếu chi bình quân 3 kỳ: Plus >30 triệu, Pro >50 triệu",
+   "status": "Đang phát hành",
+   "url": "https://www.vib.com.vn/vn/max-card"
+  },
+  {
+   "id": "vib-cash-back",
+   "bank": "VIB",
+   "name": "VIB Cash Back",
+   "network": "Mastercard",
+   "benefit": "Hoàn tiền theo danh mục đăng ký",
+   "annualFee": "899.000",
+   "feeWaiver": "Miễn năm đầu khi đạt điều kiện chi tiêu",
+   "status": "Đang phát hành",
+   "url": "https://www.vib.com.vn/vn/the-tin-dung"
+  },
+  {
+   "id": "vib-family-link",
+   "bank": "VIB",
+   "name": "VIB Family Link",
+   "network": "Visa",
+   "benefit": "Hoàn điểm Giáo dục / Y tế / Bảo hiểm (chọn 1)",
+   "annualFee": "899.000",
+   "feeWaiver": "Giảm 50% phí trọn đời cho 2 thẻ chính mở cùng lúc",
+   "status": "Đang phát hành",
+   "url": "https://www.vib.com.vn/vn/the-tin-dung/vib-family-link"
+  },
+  {
+   "id": "vib-ivy",
+   "bank": "VIB",
+   "name": "VIB Ivy Card",
+   "network": "",
+   "benefit": "Tích điểm 1% mọi giao dịch",
+   "annualFee": "Miễn phí trọn đời",
+   "status": "Đang phát hành",
+   "url": "https://www.vib.com.vn/vn/the-tin-dung"
+  },
+  {
+   "id": "vib-rewards-unlimited",
+   "bank": "VIB",
+   "name": "VIB Rewards Unlimited",
+   "network": "",
+   "benefit": "Tích điểm không giới hạn",
+   "annualFee": "",
+   "status": "Đang phát hành",
+   "url": "https://www.vib.com.vn/vn/the-tin-dung"
+  },
+  {
+   "id": "vib-travel-elite",
+   "bank": "VIB",
+   "name": "VIB Travel Élite",
+   "network": "",
+   "benefit": "Tích điểm / dặm du lịch",
+   "annualFee": "",
+   "fxFee": "0%",
+   "status": "Đang phát hành",
+   "url": "https://www.vib.com.vn/vn/the-tin-dung"
+  },
+  {
+   "id": "vib-premier-boundless",
+   "bank": "VIB",
+   "name": "VIB Premier Boundless",
+   "network": "",
+   "benefit": "Tích điểm (x2 khi chi ≥10 triệu/kỳ)",
+   "annualFee": "",
+   "status": "Đang phát hành",
+   "url": "https://www.vib.com.vn/vn/the-tin-dung/vib-premier-boundless/chuong-trinh-dam-thuong"
+  },
+  {
+   "id": "vib-priority-signature",
+   "bank": "VIB",
+   "name": "VIB Priority Signature",
+   "network": "Visa Signature",
+   "benefit": "Hoàn tiền đến 10,8 triệu/năm",
+   "annualFee": "",
+   "feeWaiver": "Dành cho KH ưu tiên",
+   "fxFee": "1,1%",
+   "status": "Đang phát hành",
+   "url": "https://www.vib.com.vn/vn/khach-hang-uu-tien"
+  },
+  {
+   "id": "cake-standard",
+   "bank": "Cake by VPBank",
+   "name": "Cake 2in1 – Standard (Freedom)",
+   "network": "Visa",
+   "benefit": "Hoàn tiền 20% nhiều ngành hàng",
+   "annualFee": "399.000 + VAT (cần xác minh)",
+   "feeWaiver": "Hoàn phí khi chi tiêu đủ điều kiện",
+   "status": "Đang phát hành",
+   "url": "https://cake.vn/the/the-cake-2in1"
+  },
+  {
+   "id": "cake-premium",
+   "bank": "Cake by VPBank",
+   "name": "Cake 2in1 – Premium",
+   "network": "Visa",
+   "benefit": "Tự chọn nhóm ngành hoàn tiền",
+   "annualFee": "Cần xác minh",
+   "status": "Đang phát hành (từ 08/2026)",
+   "url": "https://cake.vn/the/the-cake-2in1"
+  },
+  {
+   "id": "cake-be",
+   "bank": "Cake by VPBank",
+   "name": "Be Cake 2in1",
+   "network": "Đồng thương hiệu Be",
+   "benefit": "Hoàn 20% chi tiêu tại app Be",
+   "annualFee": "Cần xác minh",
+   "status": "Đang phát hành",
+   "url": "https://cake.vn/the-tin-dung"
+  },
+  {
+   "id": "cake-vieon",
+   "bank": "Cake by VPBank",
+   "name": "VieON Cake 2in1",
+   "network": "Đồng thương hiệu VieON",
+   "benefit": "Hoàn 20% chi tiêu tại app VieON",
+   "annualFee": "Cần xác minh",
+   "status": "Đang phát hành",
+   "url": "https://cake.vn/the-tin-dung"
+  },
+  {
+   "id": "cake-tudo",
+   "bank": "Cake by VPBank",
+   "name": "Thẻ Tự Do 2in1",
+   "network": "Đồng thương hiệu Vietnam Post",
+   "benefit": "Hoàn 20% chi tiêu tại app đối tác",
+   "annualFee": "Cần xác minh",
+   "status": "Đang phát hành",
+   "url": "https://cake.vn/the-tin-dung"
+  },
+  {
+   "id": "tpb-evo",
+   "bank": "TPBank",
+   "name": "TPBank EVO",
+   "network": "Visa",
+   "benefit": "Hoàn tiền chi tiêu online",
+   "annualFee": "Cần xác minh",
+   "feeWaiver": "Miễn phí năm đầu nếu có 3 giao dịch trong 90 ngày",
+   "status": "Đang phát hành",
+   "url": "https://tpb.vn/the-tin-dung-evo"
+  },
+  {
+   "id": "tpb-jcb-cashback",
+   "bank": "TPBank",
+   "name": "TPBank JCB Cashback",
+   "network": "JCB Platinum",
+   "benefit": "Hoàn tiền ẩm thực",
+   "annualFee": "Cần xác minh",
+   "feeWaiver": "Hoàn phí năm đầu khi chi ≥1,5 triệu trong 45 ngày",
+   "status": "Đang phát hành"
+  },
+  {
+   "id": "tpb-world-mc",
+   "bank": "TPBank",
+   "name": "TPBank World Mastercard",
+   "network": "Mastercard World",
+   "benefit": "Hoàn tiền y tế, giáo dục",
+   "annualFee": "Cần xác minh",
+   "status": "Đang phát hành"
+  },
+  {
+   "id": "tpb-visa-signature",
+   "bank": "TPBank",
+   "name": "TPBank Visa Signature",
+   "network": "Visa Signature",
+   "benefit": "Hoàn tiền khách sạn, nghỉ dưỡng",
+   "annualFee": "Cần xác minh",
+   "fxFee": "0,95%",
+   "status": "Đang phát hành"
+  },
+  {
+   "id": "tpb-visa-platinum",
+   "bank": "TPBank",
+   "name": "TPBank Visa Platinum",
+   "network": "Visa Platinum",
+   "benefit": "Ưu đãi theo chương trình",
+   "annualFee": "Cần xác minh",
+   "status": "Đang phát hành"
+  },
+  {
+   "id": "hsbc-live-plus",
+   "bank": "HSBC",
+   "name": "HSBC Live+",
+   "network": "Visa Platinum",
+   "benefit": "Hoàn tiền ẩm thực, mua sắm",
+   "annualFee": "800.000 (cần xác minh)",
+   "feeWaiver": "Miễn phí năm đầu theo CT mở thẻ",
+   "fxFee": "Cần xác minh",
+   "status": "Đang phát hành",
+   "url": "https://www.hsbc.com.vn/the-tin-dung/"
+  },
+  {
+   "id": "hsbc-cashback",
+   "bank": "HSBC",
+   "name": "HSBC Visa Signature Cash Back",
+   "network": "Visa Signature",
+   "benefit": "Hoàn tiền siêu thị & tạp hóa",
+   "annualFee": "800.000",
+   "feeWaiver": "Miễn phí năm đầu theo CT mở thẻ",
+   "fxFee": "3,25–3,5%",
+   "status": "Đang phát hành",
+   "url": "https://hsbc.com.vn/en-vn/credit-cards/products/cashback/"
+  },
+  {
+   "id": "hsbc-travelone",
+   "bank": "HSBC",
+   "name": "HSBC TravelOne",
+   "network": "Mastercard",
+   "benefit": "Tích điểm đổi dặm bay / điểm khách sạn",
+   "annualFee": "1.500.000",
+   "fxFee": "1,99%",
+   "status": "Đang phát hành",
+   "url": "https://www.hsbc.com.vn/en-vn/credit-cards/products/travelone/"
+  },
+  {
+   "id": "hsbc-premier-world",
+   "bank": "HSBC",
+   "name": "HSBC Premier World Mastercard",
+   "network": "Mastercard World",
+   "benefit": "Tích điểm thưởng",
+   "annualFee": "Miễn phí (KH Premier)",
+   "feeWaiver": "Chỉ cho KH Premier",
+   "status": "Đang phát hành"
+  }
+ ]
+}

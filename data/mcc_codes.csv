@@ -1,0 +1,93 @@
+mcc,domain,group,name_vi,name_en,note,sources
+5411,Mua sắm,Siêu thị & tạp hóa,"Siêu thị, cửa hàng tạp hóa","Grocery Stores, Supermarkets",,"S2, S3"
+5499,Mua sắm,Siêu thị & tạp hóa,"Cửa hàng tiện lợi, thực phẩm chuyên biệt",Misc Food Stores – Convenience Stores & Specialty Markets,Cửa hàng tiện lợi (GS25…) hay ra mã này,"S3, S6"
+5300,Mua sắm,Siêu thị & tạp hóa,Đại siêu thị bán sỉ,Wholesale Clubs,,S23
+5462,Mua sắm,Siêu thị & tạp hóa,Tiệm bánh,Bakeries,Techcombank tính vào nhóm Siêu thị,S11
+5311,Mua sắm,Bách hóa tổng hợp,"Trung tâm thương mại, bách hóa",Department Stores,,"S13, S22"
+5310,Mua sắm,Bách hóa tổng hợp,Cửa hàng giảm giá,Discount Stores,,"S22, S23"
+5331,Mua sắm,Bách hóa tổng hợp,Cửa hàng tạp hóa tổng hợp,Variety Stores,Shopee Singapore dùng mã này (tham khảo),"S8, S22"
+5399,Mua sắm,Bách hóa tổng hợp,Hàng hóa tổng hợp khác,Misc General Merchandise,TikTok Shop có lúc ra mã này (cộng đồng),"S6, S7"
+5611,Mua sắm,Thời trang,"Quần áo, phụ kiện nam",Men's & Boys' Clothing & Accessories,,S2
+5621,Mua sắm,Thời trang,Thời trang nữ may sẵn,Women's Ready-to-Wear Stores,,S2
+5631,Mua sắm,Thời trang,Phụ kiện nữ,Women's Accessory & Specialty Shops,,S2
+5641,Mua sắm,Thời trang,Quần áo trẻ em,Children's & Infants' Wear,,S2
+5651,Mua sắm,Thời trang,Thời trang gia đình,Family Clothing Stores,,S2
+5655,Mua sắm,Thời trang,Quần áo thể thao,Sports & Riding Apparel,,S2
+5661,Mua sắm,Thời trang,Giày dép,Shoe Stores,,S2
+5691,Mua sắm,Thời trang,Quần áo nam nữ,Men's & Women's Clothing Stores,,S2
+5699,Mua sắm,Thời trang,"May mặc, phụ kiện khác",Misc Apparel & Accessory Shops,,S2
+5977,Mua sắm,Mỹ phẩm & nhà thuốc,Mỹ phẩm,Cosmetic Stores,,S2
+5912,Mua sắm,Mỹ phẩm & nhà thuốc,Nhà thuốc,Drug Stores & Pharmacies,"Nhiều thẻ xếp vào nhóm Y tế, không phải Mua sắm","S6, S7"
+5732,Mua sắm,Điện tử & gia dụng,Cửa hàng điện tử,Electronics Stores,,S3
+5722,Mua sắm,Điện tử & gia dụng,Đồ gia dụng,Household Appliance Stores,,S3
+5045,Mua sắm,Điện tử & gia dụng,"Máy tính, thiết bị ngoại vi","Computers, Peripherals & Software",,S7
+5734,Mua sắm,Điện tử & gia dụng,Phần mềm máy tính,Computer Software Stores,Techcombank Visa Signature loại trừ,S1
+5712,Mua sắm,Nhà cửa,Nội thất,"Furniture, Home Furnishings & Equipment",,S7
+5719,Mua sắm,Nhà cửa,Đồ trang trí nhà,Misc Home Furnishing Specialty Stores,,S7
+5200,Mua sắm,Nhà cửa,Kho vật liệu gia đình,Home Supply Warehouse Stores,,S7
+5251,Mua sắm,Nhà cửa,Đồ kim khí,Hardware Stores,,S7
+5944,Mua sắm,Trang sức,"Trang sức, đồng hồ","Jewelry, Watch, Clock & Silverware Stores","VIB, Techcombank Spark tính Mua sắm/Thời trang; ACB, VietinBank loại trừ","S13, S22, S24, S25"
+5094,Mua sắm,Trang sức,"Đá quý, kim loại quý, đồng hồ","Precious Stones & Metals, Watches & Jewelry",ACB loại trừ (nhóm trang sức),S13
+7631,Mua sắm,Trang sức,"Sửa đồng hồ, trang sức","Watch, Clock & Jewelry Repair",ACB loại trừ (nhóm trang sức),S13
+5942,Mua sắm,"Sách, thể thao & quà",Nhà sách,Book Stores,VietinBank tính vào Giáo dục,"S12, S22"
+5943,Mua sắm,"Sách, thể thao & quà",Văn phòng phẩm,"Stationery, Office & School Supply Stores",VietinBank tính vào Giáo dục,"S12, S22"
+5941,Mua sắm,"Sách, thể thao & quà",Dụng cụ thể thao,Sporting Goods Stores,,S22
+5945,Mua sắm,"Sách, thể thao & quà","Đồ chơi, sở thích","Hobby, Toy & Game Shops",Techcombank loại trừ; VIB tính vào Mua sắm,"S1, S22"
+5947,Mua sắm,"Sách, thể thao & quà","Quà tặng, lưu niệm","Gift, Card, Novelty & Souvenir Shops",,S22
+5262,Mua sắm,Mua sắm online,Sàn thương mại điện tử,Marketplaces,Mã mới; Home Credit tính là TMĐT,"S6, S14, S23"
+5964,Mua sắm,Mua sắm online,Bán hàng qua catalog,Direct Marketing – Catalog Merchant,,S7
+5969,Mua sắm,Mua sắm online,Tiếp thị trực tiếp khác,Direct Marketing – Other Direct Marketers,Techcombank Visa Signature loại trừ,S1
+5999,Mua sắm,Mua sắm online,Bán lẻ chuyên biệt khác,Misc & Specialty Retail Stores,Techcombank loại trừ; VIB tính vào Mua sắm,"S1, S22"
+5309,Mua sắm,Miễn thuế,Cửa hàng miễn thuế,Duty Free Stores,Có thẻ tính vào Du lịch,S23
+4121,Di chuyển,Xe công nghệ & taxi,"Taxi, xe công nghệ",Taxicabs & Limousines,Grab thường ra mã này; Techcombank Signature xếp vào Du lịch,"S1, S3, S6"
+4111,Di chuyển,Giao thông công cộng,"Vận tải hành khách nội đô (metro, buýt, phà)",Local & Suburban Commuter Passenger Transportation incl. Ferries,,"S2, S3"
+4131,Di chuyển,Giao thông công cộng,"Xe khách, xe buýt",Bus Lines,,"S1, S3"
+4112,Di chuyển,Giao thông công cộng,Đường sắt chở khách,Passenger Railways,,"S1, S3"
+4789,Di chuyển,Giao thông công cộng,Dịch vụ vận chuyển khác,Transportation Services – Not Elsewhere Classified,,"S1, S3"
+4784,Di chuyển,Phí đường,Phí cầu đường (ETC),Tolls & Bridge Fees,Sacombank xếp vào nhóm MCC đặc biệt,S3
+5541,Di chuyển,Xăng dầu,Cây xăng,Service Stations,,"S10, S11"
+5542,Di chuyển,Xăng dầu,Trụ bơm xăng tự động,Automated Fuel Dispensers,,"S3, S10, S11"
+5172,Di chuyển,Xăng dầu,Xăng dầu (bán buôn),Petroleum & Petroleum Products,Techcombank tính vào nhóm Xăng dầu,S11
+5983,Di chuyển,Xăng dầu,"Đại lý nhiên liệu (gas, dầu)","Fuel Dealers – Fuel Oil, Wood, Coal & LPG",Techcombank tính vào nhóm Xăng dầu,S11
+5552,Di chuyển,Sạc xe điện,Trạm sạc xe điện,Electric Vehicle Charging,Mã mới; Techcombank tính vào nhóm Xăng dầu,S11
+7523,Di chuyển,Gửi xe,Bãi gửi xe,"Parking Lots, Parking Meters & Garages",,S7
+7512,Di chuyển,Thuê xe,Thuê ô tô,Automobile Rental Agency,Techcombank Signature xếp vào Du lịch,S1
+7513,Di chuyển,Thuê xe,Thuê xe tải,Truck & Utility Trailer Rentals,,S7
+7538,Di chuyển,Bảo dưỡng xe,"Sửa chữa, bảo dưỡng xe",Automotive Service Shops (Non-Dealer),,S7
+7542,Di chuyển,Bảo dưỡng xe,Rửa xe,Car Washes,,S7
+5533,Di chuyển,Bảo dưỡng xe,Phụ tùng ô tô,Automotive Parts & Accessories Stores,,S7
+5532,Di chuyển,Bảo dưỡng xe,Lốp xe,Automotive Tire Stores,,S7
+5511,Di chuyển,Mua xe,Đại lý ô tô,Car & Truck Dealers (New & Used),,S7
+5571,Di chuyển,Mua xe,Cửa hàng xe máy,Motorcycle Shops & Dealers,,S7
+8211,Giáo dục,Phổ thông,"Trường tiểu học, THCS, THPT",Elementary & Secondary Schools,,"S3, S4, S5"
+8220,Giáo dục,Đại học,"Đại học, cao đẳng","Colleges, Universities, Professional Schools & Junior Colleges",,"S3, S4, S16"
+8299,Giáo dục,Trung tâm đào tạo,"Trung tâm đào tạo, ngoại ngữ, kỹ năng",Schools & Educational Services – Not Elsewhere Classified,"Techcombank tính học phí ở 8211, 8220, 8299","S4, S16, S17"
+8241,Giáo dục,Trung tâm đào tạo,Đào tạo từ xa,Correspondence Schools,,"S12, S24, S26"
+8244,Giáo dục,Trung tâm đào tạo,"Trường kinh doanh, thư ký",Business & Secretarial Schools,,"S5, S17"
+8249,Giáo dục,Trung tâm đào tạo,Trường nghề,Vocational & Trade Schools,,"S5, S17"
+8351,Giáo dục,Mầm non,"Nhà trẻ, mầm non",Child Care Services,"MSB, Woori, VietinBank tính vào Giáo dục; thẻ khác cần kiểm tra thể lệ","S5, S12, S16, S26"
+5111,Giáo dục,Sách & dụng cụ học tập,Văn phòng phẩm (bán buôn),"Stationery, Office Supplies & Printing/Writing Paper",VietinBank tính vào Giáo dục,S12
+5192,Giáo dục,Sách & dụng cụ học tập,"Sách, báo, tạp chí","Books, Periodicals & Newspapers",VietinBank tính vào Giáo dục,S12
+4511,Du lịch,Hàng không,Hãng hàng không (chung),Airlines & Air Carriers – Not Elsewhere Classified,"Vietnam Airlines, Vietjet, Bamboo thường ra mã này","S1, S6, S22, S25"
+3000-3302,Du lịch,Hàng không,Mã riêng từng hãng bay,Airlines (carrier-specific codes),Danh sách đầy đủ trong tài liệu Techcombank,S1
+4582,Du lịch,Hàng không,"Sân bay, nhà ga","Airports, Flying Fields & Airport Terminals",,S23
+7011,Du lịch,Lưu trú,"Khách sạn, resort","Lodging – Hotels, Motels, Resorts",,"S1, S2, S22, S25"
+3501-3836,Du lịch,Lưu trú,Mã riêng chuỗi khách sạn,Lodging – hotel chain codes,VIB tính cả nhóm 3501–3998 vào Du lịch,"S1, S22"
+7012,Du lịch,Lưu trú,Nghỉ dưỡng chia sẻ thời gian,Timeshares,,S7
+7032,Du lịch,Lưu trú,"Trại thể thao, giải trí",Sporting & Recreational Camps,Techcombank Spark tính vào Giải trí,"S2, S25"
+7033,Du lịch,Lưu trú,Khu cắm trại,Trailer Parks & Campgrounds,Techcombank Spark tính vào Giải trí,"S2, S25"
+4722,Du lịch,Đại lý & tour,"Đại lý du lịch, OTA, tour",Travel Agencies & Tour Operators,"Agoda, Traveloka, Airbnb (cộng đồng)","S1, S2, S6, S22, S25"
+5962,Du lịch,Đại lý & tour,Bán dịch vụ du lịch trực tiếp,Direct Marketing – Travel-Related Arrangement Services,,S1
+4411,Du lịch,Tàu biển,"Du thuyền, tàu biển",Steamship & Cruise Lines,,S1
+7991,Du lịch,Tham quan,"Điểm tham quan, triển lãm",Tourist Attractions & Exhibits,Techcombank Spark tính vào Giải trí,"S2, S25"
+7996,Du lịch,Tham quan,Công viên giải trí,"Amusement Parks, Carnivals, Circuses",Vinpearl có lúc ra mã này (cộng đồng),"S2, S6, S25"
+3351-3500,Du lịch,Thuê xe,Mã riêng hãng thuê xe,Car Rental Agencies (company-specific codes),,S7
+6300,Bảo hiểm,Bảo hiểm,"Bán bảo hiểm, phí bảo hiểm","Insurance Sales, Underwriting & Premiums","MSB, LPBank, VPBank tính vào Bảo hiểm","S3, S16, S17, S18"
+5960,Bảo hiểm,Bảo hiểm,Bảo hiểm bán trực tiếp / online,Direct Marketing – Insurance Services,VPBank tính vào Bảo hiểm; Techcombank loại trừ,"S1, S3, S5, S18, S21"
+6381,Bảo hiểm,Bảo hiểm,Phí bảo hiểm (Mastercard),Insurance Premiums,LPBank tính vào Bảo hiểm,S17
+6399,Bảo hiểm,Bảo hiểm,Bảo hiểm khác (Mastercard),Insurance – Not Elsewhere Classified,Cần xác minh,S7
+4829,Loại trừ,Ví & chuyển tiền,"Chuyển tiền, nạp ví điện tử",Money Orders / Wire Transfer,Hầu hết thẻ không hoàn,"S1, S6"
+6012,Loại trừ,Ví & chuyển tiền,Tổ chức tài chính (trả nợ),"Financial Institutions – Merchandise, Services",HSBC loại trừ,S63
+5812,Khác,Ăn uống,Nhà hàng,"Eating Places, Restaurants",,S63
+5813,Khác,Ăn uống,"Quán bar, pub","Drinking Places (Bars, Taverns)",,S63
+5814,Khác,Ăn uống,"Đồ ăn nhanh, cà phê",Fast Food Restaurants,,S63
