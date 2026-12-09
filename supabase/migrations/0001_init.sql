@@ -2,13 +2,15 @@
 -- Dữ liệu tham chiếu (MCC, thương hiệu, thẻ, luật) ai cũng đọc được.
 -- Dữ liệu người dùng (ví thẻ, đóng góp) chỉ chủ sở hữu đọc/ghi (RLS).
 
-create extension if not exists pg_trgm;
-create extension if not exists unaccent;
+-- Supabase đặt extension trong schema "extensions"
+create schema if not exists extensions;
+create extension if not exists pg_trgm with schema extensions;
+create extension if not exists unaccent with schema extensions;
 
 -- Hàm bỏ dấu dùng được trong index (unaccent mặc định không IMMUTABLE)
 create or replace function public.f_unaccent(text) returns text
   language sql immutable parallel safe as
-$$ select lower(public.unaccent('public.unaccent'::regdictionary, replace($1, 'đ', 'd'))) $$;
+$$ select lower(extensions.unaccent('extensions.unaccent'::regdictionary, replace($1, 'đ', 'd'))) $$;
 
 -- ---------- Dữ liệu tham chiếu ----------
 create table mcc_codes (
@@ -49,7 +51,7 @@ create table merchants (
   note text,
   created_at timestamptz not null default now()
 );
-create index merchants_brand_trgm on merchants using gin (f_unaccent(brand) gin_trgm_ops);
+create index merchants_brand_trgm on merchants using gin (f_unaccent(brand) extensions.gin_trgm_ops);
 
 create table merchant_mcc (
   id bigserial primary key,
@@ -167,7 +169,7 @@ create trigger on_auth_user_created after insert on auth.users
 
 -- Tìm thương hiệu theo tên không dấu (dùng cho app khi chuyển sang đọc từ DB)
 create or replace function public.search_merchants(q text, max_rows int default 20)
-returns setof merchants language sql stable as
+returns setof merchants language sql stable set search_path = public, extensions as
 $$
   select * from merchants
   where f_unaccent(brand) % f_unaccent(q)

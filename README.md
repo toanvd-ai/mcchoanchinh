@@ -30,7 +30,7 @@ npm run build
 ## Cài Supabase (1 lần)
 
 1. supabase.com → New project, region **Southeast Asia (Singapore)**.
-2. SQL Editor → chạy `supabase/migrations/0001_init.sql`, rồi `supabase/seed.sql`.
+2. SQL Editor → New query → dán toàn bộ `supabase/setup.sql` (schema + dữ liệu) → Run.
 3. Authentication → Providers → **Google**: bật, dán Client ID/Secret tạo ở Google Cloud Console
    (OAuth client "Web", Authorized redirect URI = `https://<project>.supabase.co/auth/v1/callback`).
 4. Authentication → URL Configuration: Site URL = domain Vercel; Redirect URLs thêm `https://<domain>/auth/callback` và `http://localhost:3000/auth/callback`.
